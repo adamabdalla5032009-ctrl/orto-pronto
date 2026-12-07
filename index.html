@@ -1,0 +1,1309 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Orto Pronto – Il piano del tuo orto 2027 in 2 minuti</title>
+<meta name="description" content="Dicci dove sei, quanto spazio hai e cosa vuoi coltivare: ricevi il disegno del tuo orto e il calendario di semine, trapianti e raccolti per la tua zona. Anteprima gratis, 6,90€ una volta sola.">
+<meta property="og:title" content="Il piano del tuo orto 2027, pronto in 2 minuti">
+<meta property="og:description" content="Disegno dell'orto su misura + calendario di semine e raccolti per la tua zona. Anteprima gratis, 6,90€ una volta sola.">
+<meta property="og:image" content="https://adamabdalla5032009-ctrl.github.io/orto-pronto/og.jpg">
+<meta property="og:url" content="https://adamabdalla5032009-ctrl.github.io/orto-pronto/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#24502c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2324502c'/%3E%3Cpath d='M32 52V30' stroke='%23fff' stroke-width='5' stroke-linecap='round'/%3E%3Cpath d='M32 32C32 20 22 14 12 15c0 10 8 17 20 17z' fill='%238fd16a'/%3E%3Cpath d='M32 28c0-10 9-16 20-15 0 9-8 15-20 15z' fill='%23c6ef9c'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--g:#24502c;--g-d:#183a1f;--leaf:#3f8f3a;--leaf-l:#e8f4df;--ink:#1f2a1c;--muted:#5d6656;--line:#e3dccb;--bg:#fbf7ef;--soil:#8a5a2b;--terra:#c8553d;--sun:#f4b942;--wa:#169c55;--wa-d:#0f7d43;--red:#c63b2e;--radius:18px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Nunito",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:17px;color:var(--ink);background:var(--bg);line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:var(--leaf)}
+h1,h2,h3{line-height:1.15;margin:0 0 .5em;letter-spacing:-.01em}
+h1{font-size:clamp(2.1rem,5.4vw,3.4rem);font-weight:900}
+h2{font-size:clamp(1.65rem,3.6vw,2.35rem);font-weight:900}
+h3{font-size:1.15rem;font-weight:900}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;border:0;border-radius:999px;padding:15px 26px;font:900 1.05rem "Nunito",sans-serif;cursor:pointer;text-decoration:none;transition:transform .1s,background .15s,box-shadow .15s;text-align:center;line-height:1.2}
+.btn:active{transform:scale(.98)}
+.btn-main{background:var(--g);color:#fff;box-shadow:0 8px 22px rgba(36,80,44,.28)}
+.btn-main:hover{background:var(--g-d)}
+.btn-green{background:var(--wa);color:#fff;box-shadow:0 8px 22px rgba(22,156,85,.3)}
+.btn-green:hover{background:var(--wa-d)}
+.btn-ghost{background:#fff;color:var(--g);border:2px solid var(--line)}
+.btn-ghost:hover{border-color:var(--leaf)}
+.btn-pp{background:#ffc439;color:#13284b;box-shadow:0 8px 22px rgba(255,196,57,.35)}
+.btn-pp:hover{background:#f2b52a}
+.btn[disabled]{opacity:.6;cursor:wait}
+.btn svg{flex:0 0 auto}
+
+.topbar{background:var(--g-d);color:#e3f0da;font-size:.92rem;text-align:center;padding:8px 14px}
+.topbar b{color:var(--sun)}
+header.nav{position:sticky;top:0;z-index:40;background:rgba(251,247,239,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:62px;gap:10px}
+.logo{display:flex;align-items:center;gap:9px;font-weight:900;font-size:1.25rem;color:var(--g);text-decoration:none;white-space:nowrap}
+.logo svg{width:32px;height:32px;flex:0 0 auto}
+.logo span{color:var(--leaf)}
+.nav-r{display:flex;gap:10px;align-items:center}
+.nav .btn{padding:10px 18px;font-size:.96rem}
+.helpbtn{display:inline-flex;align-items:center;gap:6px;border:2px solid var(--line);background:#fff;color:var(--g);border-radius:999px;padding:8px 14px;font:900 .95rem "Nunito",sans-serif;cursor:pointer;white-space:nowrap}
+.helpbtn:hover{border-color:var(--leaf)}
+
+.hero{padding:48px 0 64px;background:radial-gradient(900px 480px at 90% 0%,#e6f2d8,transparent 65%),radial-gradient(700px 420px at 0% 100%,#fbe9cf,transparent 60%)}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
+.kicker{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-weight:800;font-size:.9rem;color:var(--leaf);margin-bottom:16px}
+.kicker i{width:8px;height:8px;border-radius:50%;background:var(--leaf);box-shadow:0 0 0 4px rgba(63,143,58,.15)}
+.lead{font-size:1.18rem;color:var(--muted);max-width:33em;margin:0 0 24px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.ticks{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:9px}
+.ticks li{display:flex;gap:10px;align-items:flex-start;font-weight:800}
+.ticks li::before{content:"";flex:0 0 22px;height:22px;border-radius:50%;background:var(--leaf) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12.5l4 4 8-9' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/14px no-repeat;margin-top:2px}
+.hero-visual{position:relative;height:540px}
+.hero-visual img{position:absolute;width:64%;height:auto;border-radius:6px;box-shadow:0 30px 60px rgba(36,80,44,.25),0 4px 12px rgba(36,80,44,.12);background:#fff}
+.hero-visual .i1{left:0;top:40px;transform:rotate(-5deg)}
+.hero-visual .i2{right:0;top:0;transform:rotate(4deg);z-index:2}
+.badge{position:absolute;z-index:3;right:4%;bottom:6px;background:var(--sun);color:var(--g-d);border-radius:50%;width:124px;height:124px;display:flex;flex-direction:column;align-items:center;justify-content:center;transform:rotate(-10deg);box-shadow:0 14px 28px rgba(0,0,0,.18);font-weight:900;line-height:1.05;text-align:center;border:4px solid #fff}
+.badge b{font-size:1.85rem}
+.badge small{font-size:.74rem;font-weight:900}
+
+section{padding:72px 0}
+.center{text-align:center}
+.sub{color:var(--muted);font-size:1.1rem;max-width:40em;margin:0 auto 34px}
+.white{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+.probs{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.prob{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+.white .prob{background:var(--bg)}
+.prob .ic{width:48px;height:48px;border-radius:14px;background:#fdebe6;display:flex;align-items:center;justify-content:center;font-size:1.5rem;margin-bottom:12px}
+.prob p{margin:0;color:var(--muted)}
+.sol{margin-top:22px;background:var(--g);color:#fff;border-radius:var(--radius);padding:26px 28px;display:flex;gap:18px;align-items:center;flex-wrap:wrap;justify-content:space-between}
+.sol p{margin:0;font-size:1.12rem;font-weight:800;max-width:40em}
+.sol b{color:var(--sun)}
+
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+.step .n{width:42px;height:42px;border-radius:50%;background:var(--leaf);color:#fff;font-weight:900;font-size:1.15rem;display:flex;align-items:center;justify-content:center;margin-bottom:12px}
+.step p{margin:0;color:var(--muted)}
+.gets{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.get{background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+.get .ic{font-size:1.9rem;margin-bottom:6px}
+.get p{margin:0;color:var(--muted);font-size:.97rem}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(63,143,58,.55)}50%{box-shadow:0 0 0 12px rgba(63,143,58,0)}}
+.pulse{animation:pulse 1.1s ease 3}
+
+/* builder */
+#crea{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);scroll-margin-top:60px}
+.builder{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px;align-items:start}
+.prog{display:flex;gap:6px;margin-bottom:18px}
+.prog button{flex:1;min-width:0;border:0;background:var(--bg);border-radius:10px;padding:8px 4px;font:800 .82rem "Nunito",sans-serif;color:var(--muted);cursor:pointer;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.prog button b{display:block;font-size:1.02rem;color:inherit}
+.prog button.on{background:var(--g);color:#fff}
+.prog button.done{background:var(--leaf-l);color:var(--g)}
+.pane{display:none}
+.pane.on{display:block;animation:fade .2s ease-out}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.pane h3{font-size:1.4rem;margin-bottom:4px}
+.pane .hint{color:var(--muted);font-size:.97rem;margin:0 0 16px}
+.field{margin-bottom:16px}
+.field label,.field .lbl{display:block;font-weight:900;margin-bottom:7px;font-size:1rem}
+.field .opt{font-weight:600;color:var(--muted);font-size:.88rem}
+input[type=text],select,textarea{width:100%;font:700 1.02rem "Nunito",sans-serif;color:var(--ink);background:var(--bg);border:2px solid var(--line);border-radius:12px;padding:12px 13px;outline:none;transition:border .15s;-webkit-appearance:none;appearance:none}
+select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 9l6 6 6-6' fill='none' stroke='%235d6656' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center;background-size:18px;padding-right:38px}
+textarea{min-height:90px;resize:vertical;line-height:1.45}
+input:focus,select:focus,textarea:focus{border-color:var(--leaf);background:#fff}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.optc{border:2px solid var(--line);background:#fff;border-radius:16px;padding:14px 14px;text-align:left;cursor:pointer;font:inherit;color:var(--ink);transition:all .12s;display:flex;gap:10px;align-items:flex-start}
+.optc:hover{border-color:var(--leaf)}
+.optc .oi{font-size:1.6rem;line-height:1}
+.optc b{display:block;font-size:1.05rem;font-weight:900}
+.optc small{display:block;color:var(--muted);font-size:.86rem;font-weight:600;line-height:1.3;margin-top:2px}
+.optc.on{border-color:var(--g);background:var(--leaf-l);box-shadow:0 0 0 2px var(--g) inset}
+.seg{display:flex;background:var(--bg);border:2px solid var(--line);border-radius:12px;padding:4px;gap:4px}
+.seg button{flex:1;border:0;background:transparent;border-radius:9px;padding:11px 6px;font:800 .98rem "Nunito",sans-serif;color:var(--muted);cursor:pointer;min-width:0}
+.seg button.on{background:#fff;color:var(--g);box-shadow:0 2px 6px rgba(0,0,0,.09)}
+.stepper{display:flex;align-items:center;gap:10px}
+.stepper button{width:52px;height:52px;border-radius:14px;border:2px solid var(--line);background:#fff;font:900 1.5rem "Nunito",sans-serif;color:var(--g);cursor:pointer;flex:0 0 auto}
+.stepper button:hover{border-color:var(--leaf)}
+.stepper output{flex:1;text-align:center;font-weight:900;font-size:1.6rem;background:var(--bg);border:2px solid var(--line);border-radius:14px;padding:6px 0}
+.stepper output small{font-size:1rem;color:var(--muted)}
+.area{background:var(--leaf-l);border-radius:12px;padding:10px 14px;font-weight:800;color:var(--g);margin:-4px 0 16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:2px solid var(--line);background:#fff;border-radius:999px;padding:8px 13px;font:800 .95rem "Nunito",sans-serif;color:var(--ink);cursor:pointer;text-align:left;transition:all .12s}
+.chip:hover{border-color:var(--leaf)}
+.chip.on{background:var(--g);border-color:var(--g);color:#fff}
+.chip.on::after{content:" ✓"}
+.chip[disabled]{opacity:.45;cursor:not-allowed;text-decoration:line-through}
+.chip .em{margin-right:4px}
+.catlbl{font-size:.78rem;font-weight:900;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:14px 0 7px}
+.season{border:2px solid var(--line);border-radius:16px;padding:14px;margin-bottom:14px}
+.season h4{margin:0 0 2px;font-size:1.08rem}
+.season .small{margin:0 0 6px}
+.quick{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 10px}
+.quick button{border:0;background:var(--bg);border-radius:999px;padding:7px 12px;font:800 .88rem "Nunito",sans-serif;color:var(--g);cursor:pointer}
+.quick button:hover{background:var(--leaf-l)}
+.navbtns{display:flex;gap:10px;margin-top:20px}
+.navbtns .btn{flex:1;padding:14px 18px}
+.dlbox{background:var(--bg);border:2px solid var(--line);border-radius:16px;padding:16px;margin-top:6px}
+.dlbox .btn{width:100%;margin-top:10px}
+.small{font-size:.88rem;color:var(--muted)}
+.unl{display:none;background:#e7f7ee;border:2px solid #b5e4c9;color:var(--wa-d);border-radius:12px;padding:11px 14px;font-weight:900;text-align:center;margin-bottom:12px;font-size:.95rem}
+body.unlocked .unl{display:block}
+body.unlocked .lockonly{display:none}
+.summary{background:var(--bg);border:2px solid var(--line);border-radius:16px;padding:14px 16px;margin-bottom:14px}
+.summary h4{margin:0 0 6px;font-size:1.02rem}
+.summary ul{margin:0;padding-left:18px;display:grid;gap:3px;font-weight:700}
+.warn{background:#fff4d6;border:2px solid #f0d58a;color:#5c4510;border-radius:12px;padding:10px 13px;font-size:.92rem;margin-bottom:12px;font-weight:700}
+
+.preview{position:sticky;top:78px}
+.pages{position:relative;background:#ece6d8;border-radius:12px;padding:12px;max-height:calc(100vh - 170px);overflow:auto;min-height:300px}
+.pages canvas{display:block;width:100%;height:auto;background:#fff;border-radius:3px;box-shadow:0 8px 24px rgba(36,80,44,.18);margin-bottom:12px}
+.pages canvas:last-child{margin-bottom:0}
+.loading{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:10px;color:var(--muted);font-weight:800;font-size:.95rem;background:rgba(236,230,216,.7);border-radius:12px;opacity:0;pointer-events:none;transition:opacity .2s;text-align:center;padding:20px}
+.loading.on{opacity:1}
+.spin{width:28px;height:28px;border-radius:50%;border:3px solid #d6cdb6;border-top-color:var(--leaf);animation:sp .8s linear infinite}
+@keyframes sp{to{transform:rotate(360deg)}}
+.pnote{margin:8px 2px 0;font-size:.88rem;color:var(--muted);text-align:center}
+.mprev{display:none}
+
+.price-box{max-width:620px;margin:0 auto;background:#fff;border:3px solid var(--g);border-radius:24px;padding:34px 30px;text-align:center;position:relative;box-shadow:0 20px 50px rgba(36,80,44,.14)}
+.ribbon{position:absolute;top:-16px;left:50%;transform:translateX(-50%);background:var(--leaf);color:#fff;font-weight:900;border-radius:999px;padding:6px 18px;font-size:.9rem;white-space:nowrap}
+.price{font-size:3.6rem;font-weight:900;color:var(--g);line-height:1;margin:8px 0 4px}
+.price-box ul{list-style:none;padding:0;margin:20px auto 24px;text-align:left;max-width:440px;display:grid;gap:10px}
+.price-box li{display:flex;gap:10px;font-weight:800}
+.price-box li::before{content:"✓";color:var(--leaf);font-weight:900;flex:0 0 auto}
+.cmp{width:100%;max-width:900px;margin:0 auto;border-collapse:separate;border-spacing:0;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;font-size:.97rem}
+.cmp th,.cmp td{padding:13px 12px;text-align:center;border-bottom:1px solid var(--line)}
+.cmp tr:last-child td{border-bottom:0}
+.cmp th{background:var(--bg);font-weight:900}
+.cmp td:first-child,.cmp th:first-child{text-align:left;font-weight:800}
+.cmp .us{background:#eef7e8}
+.cmp th.us{background:var(--g);color:#fff}
+.y{color:var(--leaf);font-weight:900}.n{color:var(--red);font-weight:900}
+
+.faq{max-width:780px;margin:0 auto}
+details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:0 20px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:900;padding:17px 0;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.4rem;line-height:1;color:var(--leaf)}
+details[open] summary::after{content:"–"}
+details p,details ol,details ul{margin:0 0 16px;color:var(--muted)}
+details ol,details ul{padding-left:20px;display:grid;gap:4px}
+
+footer{background:var(--g-d);color:#d4e4cb;padding:40px 0 110px;font-size:.94rem}
+footer a{color:var(--sun)}
+footer .wrap{display:grid;gap:10px}
+.foot-links{display:flex;flex-wrap:wrap;gap:8px 18px}
+.foot-links a{font-weight:800;text-decoration:none}
+
+.mbar{display:none;position:fixed;left:10px;right:10px;bottom:10px;z-index:50;gap:8px}
+.mbar .btn{flex:1;padding:14px 12px;font-size:1rem}
+
+.modal{position:fixed;inset:0;z-index:100;background:rgba(20,30,15,.55);display:none;align-items:flex-end;justify-content:center}
+.modal.open{display:flex}
+.modal .box{background:#fff;width:100%;max-width:560px;max-height:92vh;overflow:auto;border-radius:22px 22px 0 0;padding:26px 20px 26px;position:relative;animation:up .22s ease-out}
+.modal.wide .box{max-width:760px}
+@media(min-width:700px){.modal{align-items:center;padding:20px}.modal .box{border-radius:22px;padding:30px}}
+@keyframes up{from{transform:translateY(30px);opacity:0}to{transform:none;opacity:1}}
+.x{position:absolute;top:12px;right:12px;width:40px;height:40px;border-radius:50%;border:0;background:var(--bg);font-size:1.35rem;cursor:pointer;z-index:2}
+.paybox{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:14px 0}
+.payrow{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.payrow span{color:var(--muted);font-size:.86rem;font-weight:900;text-transform:uppercase;letter-spacing:.03em}
+.steps-mini{margin:0;padding-left:20px;display:grid;gap:7px}
+.or{display:flex;align-items:center;gap:10px;color:var(--muted);font-size:.88rem;font-weight:800;margin:16px 0}
+.or::before,.or::after{content:"";flex:1;border-top:1px dashed var(--line)}
+.code-in{display:flex;gap:8px;margin-top:8px}
+.code-in input{text-transform:uppercase;letter-spacing:.06em}
+.code-in .btn{padding:12px 20px}
+.msg{margin-top:8px;font-weight:800;min-height:1.3em;font-size:.95rem}
+.msg.err{color:var(--red)}.msg.ok{color:var(--wa)}
+hr.sep{border:0;border-top:1px dashed var(--line);margin:18px 0}
+.help-list details{border-radius:12px;padding:0 16px;margin-bottom:8px;background:var(--bg)}
+.help-list summary{padding:13px 0;font-size:1rem}
+.report{background:#fff8ec;border:2px solid #f6dfb5;border-radius:16px;padding:16px;margin-top:14px}
+.report h3{margin:0 0 4px}
+.report select,.report textarea{margin-top:8px;background:#fff}
+.iab{display:none;background:#fff4d6;border:2px solid #f0d58a;color:#5c4510;border-radius:12px;padding:12px 14px;font-size:.92rem;margin-top:12px}
+
+@media(max-width:940px){
+  .hero .wrap,.builder{grid-template-columns:1fr}
+  .hero{padding:24px 0 48px}
+  .hero-visual{order:-1;height:350px;max-width:420px;margin:0 auto;width:100%}
+  .hero-visual img{width:60%}
+  .badge{width:104px;height:104px}.badge b{font-size:1.5rem}
+  .probs,.steps{grid-template-columns:1fr}
+  .gets{grid-template-columns:1fr 1fr}
+  .preview{display:none}
+  .mprev{display:block}
+  .mbar{display:flex}
+  .nav .btn{display:none}
+  section{padding:54px 0}
+  .pages{max-height:none}
+  .cmp{font-size:.84rem}.cmp th,.cmp td{padding:10px 6px}
+}
+@media(max-width:480px){.opts{grid-template-columns:1fr}.gets{grid-template-columns:1fr}.logo{font-size:1.12rem}.helpbtn{padding:7px 11px;font-size:.9rem}.prog button{font-size:.72rem}}
+</style>
+</head>
+<body>
+
+<div class="topbar">🌱 Il piano del tuo orto 2027 in 2 minuti · <b>Anteprima gratis</b> · 6,90€ una volta sola</div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="#"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#24502c"/><path d="M32 52V30" stroke="#fff" stroke-width="5" stroke-linecap="round"/><path d="M32 32C32 20 22 14 12 15c0 10 8 17 20 17z" fill="#8fd16a"/><path d="M32 28c0-10 9-16 20-15 0 9-8 15-20 15z" fill="#c6ef9c"/></svg>Orto <span>Pronto</span></a>
+    <div class="nav-r">
+      <button type="button" class="helpbtn" data-open-help>❓ Guida</button>
+      <a class="btn btn-main" href="#crea">Crea il piano</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="kicker"><i></i>Orto in terra o sul balcone · Nord, Centro e Sud</span>
+      <h1>Il tuo orto 2027, progettato in 2 minuti</h1>
+      <p class="lead">Dicci dove sei, quanto spazio hai e cosa vuoi mangiare. Ricevi <b>il disegno del tuo orto</b> con ogni pianta al posto giusto e <b>il calendario di semine, trapianti e raccolti</b> per la tua zona, da stampare e appendere.</p>
+      <div class="ctas">
+        <a class="btn btn-main" href="#crea">Crea il tuo piano gratis →</a>
+        <a class="btn btn-ghost" href="#come">Come funziona</a>
+      </div>
+      <ul class="ticks">
+        <li>Sai cosa seminare, dove e quando: mese per mese</li>
+        <li>Le piante amiche vicine, quelle che si danno fastidio lontane</li>
+        <li>Vedi il piano completo prima di pagare</li>
+      </ul>
+    </div>
+    <div class="hero-visual">
+      <img class="i1" src="img/piano-calendario.jpg" alt="Esempio: calendario di semine e raccolti" width="595" height="842">
+      <img class="i2" src="img/piano-orto.jpg" alt="Esempio: disegno dell'orto con le file di ortaggi" width="595" height="842">
+      <div class="badge"><small>Piano completo</small><b>6,90€</b><small>una volta sola</small></div>
+    </div>
+  </div>
+</section>
+
+<section class="white">
+  <div class="wrap">
+    <h2 class="center">Perché tanti orti danno meno di quanto potrebbero</h2>
+    <p class="sub center">Non è colpa del pollice verde: quasi sempre sono questi tre errori.</p>
+    <div class="probs">
+      <div class="prob"><div class="ic">🥶</div><h3>Semini nel mese sbagliato</h3><p>Troppo presto e il freddo brucia le piantine. Troppo tardi e raccogli poco. E i tempi del Nord non sono quelli del Sud.</p></div>
+      <div class="prob"><div class="ic">⚔️</div><h3>Metti vicine le piante sbagliate</h3><p>Fagiolini e cipolle, pomodori e patate: alcune piante si ostacolano e si ammalano più facilmente.</p></div>
+      <div class="prob"><div class="ic">📏</div><h3>Lo spazio non basta mai</h3><p>Piante troppo fitte che si fanno ombra, oppure 15 zucchine e 3 pomodori. Lo spazio va diviso con le misure giuste.</p></div>
+    </div>
+    <div class="sol">
+      <p>Con <b>Orto Pronto</b> hai un piano <b>su misura</b>: quante piante ci stanno, in quale fila, a che distanza e in che mese, per la tua zona.</p>
+      <a class="btn btn-green" href="#crea">Prova gratis</a>
+    </div>
+  </div>
+</section>
+
+<section id="come">
+  <div class="wrap">
+    <h2 class="center">Come funziona</h2>
+    <p class="sub center">Dal telefono, in 2 minuti. Senza registrarti.</p>
+    <div class="steps">
+      <div class="step"><div class="n">1</div><h3>Dove e quanto spazio</h3><p>Scegli la tua zona e scrivi le misure dell'orto, oppure dicci quanto è grande il balcone.</p></div>
+      <div class="step"><div class="n">2</div><h3>Cosa vuoi coltivare</h3><p>Tocca gli ortaggi che ti piacciono. Il piano li dispone da solo, con le distanze giuste.</p></div>
+      <div class="step"><div class="n">3</div><h3>Guarda e scarica</h3><p>L'anteprima è gratis. Con il codice scarichi il piano in PDF, da stampare o tenere sul telefono.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="white" style="padding-top:56px;padding-bottom:56px">
+  <div class="wrap">
+    <h2 class="center">Cosa trovi nel tuo piano</h2>
+    <p class="sub center">Un PDF di 5–7 pagine, fatto per il tuo orto e la tua zona.</p>
+    <div class="gets">
+      <div class="get"><div class="ic">🗺️</div><h3>Il disegno dell'orto</h3><p>Fila per fila (o vaso per vaso): cosa mettere, quante piante e a che distanza.</p></div>
+      <div class="get"><div class="ic">📅</div><h3>Il calendario dell'anno</h3><p>Semina, trapianto e raccolta di ogni ortaggio, mese per mese, per la tua zona.</p></div>
+      <div class="get"><div class="ic">✅</div><h3>Cosa fare ogni mese</h3><p>La lista dei lavori di gennaio, febbraio, marzo… così non ti dimentichi niente.</p></div>
+      <div class="get"><div class="ic">🌿</div><h3>Le schede degli ortaggi</h3><p>Vicini amici e nemici, consigli pratici e cosa piantare l'anno dopo nello stesso posto.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="crea">
+  <div class="wrap">
+    <h2 class="center">Crea il piano del tuo orto</h2>
+    <p class="sub center">L'anteprima si aggiorna mentre scegli. I tuoi dati restano sul tuo telefono: non li riceviamo e non li salviamo.</p>
+    <div class="builder">
+      <div class="form">
+        <div class="unl">✓ Codice attivo: puoi modificare e riscaricare il piano quando vuoi</div>
+        <div class="prog" id="prog"></div>
+
+        <div class="pane" data-step="1">
+          <h3>Dove si trova il tuo orto?</h3>
+          <p class="hint">Serve per il calendario: al Sud si semina prima, al Nord e in montagna più tardi.</p>
+          <div class="opts" id="zona"></div>
+        </div>
+
+        <div class="pane" data-step="2">
+          <h3>Quanto spazio hai?</h3>
+          <p class="hint">Non serve la precisione: un passo normale è circa 70–80 cm.</p>
+          <div class="field"><div class="seg" id="tipo"><button type="button" data-v="terra">🟫 Orto in terra</button><button type="button" data-v="balcone">🪴 Balcone o terrazzo</button></div></div>
+          <div id="terraBox">
+            <div class="field"><span class="lbl">Lato lungo</span><div class="stepper" data-k="lung"><button type="button" data-d="-0.5" aria-label="Meno">−</button><output></output><button type="button" data-d="0.5" aria-label="Più">+</button></div></div>
+            <div class="field"><span class="lbl">Lato corto</span><div class="stepper" data-k="larg"><button type="button" data-d="-0.5" aria-label="Meno">−</button><output></output><button type="button" data-d="0.5" aria-label="Più">+</button></div></div>
+            <div class="area" id="area"></div>
+          </div>
+          <div id="balcBox" style="display:none">
+            <div class="field"><span class="lbl">Quanti vasi o fioriere ci stanno?</span><div class="opts" id="balc"></div></div>
+          </div>
+          <div class="field"><span class="lbl">Per quante persone?</span><div class="seg" id="persone"><button type="button" data-v="1">1</button><button type="button" data-v="2">2</button><button type="button" data-v="3">3</button><button type="button" data-v="4">4</button><button type="button" data-v="5">5</button><button type="button" data-v="6">6+</button></div>
+            <p class="small" style="margin:6px 0 0">Serve per decidere quante piante di ogni ortaggio. Se lo spazio è poco, ne mettiamo di meno.</p></div>
+        </div>
+
+        <div class="pane" data-step="3">
+          <h3>Cosa vuoi coltivare?</h3>
+          <p class="hint">Abbiamo già scelto i più comuni: tocca un ortaggio per toglierlo o aggiungerlo.</p>
+          <div class="field"><span class="lbl">Quale orto vuoi progettare?</span><div class="seg" id="stag"><button type="button" data-v="E">☀️ Primavera–estate</button><button type="button" data-v="I">❄️ Autunno–inverno</button><button type="button" data-v="EI">Tutti e due</button></div></div>
+          <div id="vegBox"></div>
+        </div>
+
+        <div class="pane" data-step="4">
+          <h3>Il tuo piano è pronto</h3>
+          <p class="hint">Controlla l'anteprima. Puoi tornare indietro e cambiare tutto quando vuoi.</p>
+          <div id="summary"></div>
+          <div class="field"><label for="nome">Nome sul piano <span class="opt">(facoltativo)</span></label><input type="text" id="nome" maxlength="40" placeholder="es. L'orto di nonno Gino"></div>
+          <div class="mprev"><div class="pages" id="pagesM"><div class="loading on"><div class="spin"></div>Preparo l'anteprima…</div></div></div>
+          <div class="dlbox">
+            <div class="lockonly"><b>L'anteprima è gratis.</b> <span class="small">Per scaricare il piano senza la scritta «ANTEPRIMA»: 6,90€ una volta sola.</span></div>
+            <button type="button" class="btn btn-main" id="dlBtn">⬇️ Scarica il piano (PDF)</button>
+            <p class="small lockonly" style="text-align:center;margin:10px 0 0">Hai già il codice? <a href="#" data-open-pay>Inseriscilo qui</a></p>
+            <div class="iab" id="iab">⚠️ <b>Sei nel browser di Facebook o Instagram</b>, dove i download spesso non partono. Tocca <b>⋮</b> o <b>⋯</b> in alto e scegli <b>«Apri nel browser»</b>. Lì dovrai rifare le scelte e reinserire il codice.</div>
+          </div>
+        </div>
+
+        <div class="navbtns"><button type="button" class="btn btn-ghost" id="prevBtn">← Indietro</button><button type="button" class="btn btn-main" id="nextBtn">Avanti →</button></div>
+        <p class="small" style="text-align:center;margin-top:12px">Il piano si salva da solo su questo telefono. · <a href="#" data-open-help>Serve aiuto?</a></p>
+      </div>
+
+      <div class="preview">
+        <div class="pages" id="pagesD"><div class="loading on"><div class="spin"></div>Preparo l'anteprima…</div></div>
+        <p class="pnote" id="pnote">Anteprima gratuita · nel PDF scaricato la scritta «ANTEPRIMA» non c'è</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="prezzo">
+  <div class="wrap">
+    <div class="price-box">
+      <div class="ribbon">Paghi una volta sola</div>
+      <h2>Il piano completo del tuo orto</h2>
+      <div class="price">6,90€</div>
+      <div class="small">costa come due bustine di semi · niente abbonamenti</div>
+      <ul>
+        <li>Disegno dell'orto o dei vasi, con quante piante e dove</li>
+        <li>Calendario di semine, trapianti e raccolti per la tua zona</li>
+        <li>Cosa fare mese per mese + schede di ogni ortaggio</li>
+        <li>Lo cambi e lo riscarichi quando vuoi, anche per l'orto d'autunno</li>
+        <li>Paghi con PayPal o bonifico, senza registrarti</li>
+      </ul>
+      <button type="button" class="btn btn-green" data-open-pay style="width:100%;max-width:420px"><svg viewBox="0 0 32 32" width="22" height="22" aria-hidden="true"><path fill="#fff" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.9-1.6l-.4-.3-3.8 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.8-3.8-1.8-5.9C5 9.9 9.9 5.1 16 5.1s11 4.8 11 10.7-4.9 10.6-11 10.6zm6-7.9c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.7-1.7-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6l-1-2.5c-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.3 1.4 3.6c.2.2 2.4 3.7 5.8 5.1 2.9 1.1 3.5.9 4.1.8.6-.1 2-.8 2.3-1.6.3-.8.3-1.5.2-1.6-.1-.1-.3-.2-.6-.3z"/></svg> Paga tramite WhatsApp</button>
+      <p class="small" style="margin-top:12px">Hai già il codice? <a href="#" data-open-pay>Inseriscilo qui</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="white">
+  <div class="wrap">
+    <h2 class="center">Perché conviene</h2>
+    <p class="sub center">Il confronto con quello che si usa di solito.</p>
+    <table class="cmp">
+      <tr><th></th><th class="us">Orto Pronto</th><th>Calendari gratis online</th><th>App per l'orto</th></tr>
+      <tr><td>Costo</td><td class="us"><b>6,90€ una volta</b></td><td>Gratis</td><td>Spesso 20–30€ l'anno</td></tr>
+      <tr><td>Su misura per il tuo spazio</td><td class="us y">Sì</td><td class="n">No</td><td>In parte</td></tr>
+      <tr><td>Calendario per la tua zona</td><td class="us y">Sì</td><td>Spesso uno solo per tutta Italia</td><td>Dipende</td></tr>
+      <tr><td>Quante piante e dove metterle</td><td class="us y">Sì</td><td class="n">No</td><td>In parte</td></tr>
+      <tr><td>In italiano, semplice</td><td class="us y">Sì</td><td class="y">Sì</td><td>Spesso in inglese</td></tr>
+      <tr><td>Da stampare e appendere</td><td class="us y">Sì</td><td>In parte</td><td class="n">No</td></tr>
+    </table>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <h2 class="center">Domande frequenti</h2>
+    <div class="faq">
+      <details><summary>Come pago e quando ricevo il codice?</summary><p>Premi «Paga tramite WhatsApp»: si apre una chat con noi con il messaggio già scritto. Paghi 6,90€ con PayPal o con bonifico e appena vediamo il pagamento ti mandiamo il codice su WhatsApp, di solito in pochi minuti (dalle 9 alle 22).</p></details>
+      <details><summary>C'è un abbonamento o un rinnovo automatico?</summary><p>No. Paghi 6,90€ una volta sola e basta. Non ti chiediamo carte di credito e non c'è niente da disdire.</p></details>
+      <details><summary>Ho solo un balcone: va bene lo stesso?</summary><p>Sì. Scegli «Balcone o terrazzo»: il piano ti dice quanti vasi o fioriere usare, di che misura e cosa metterci dentro. Gli ortaggi troppo grandi per il vaso (come zucca e anguria) vengono segnalati.</p></details>
+      <details><summary>Sono alle prime armi: è troppo complicato?</summary><p>No, è fatto proprio per chi inizia. Il piano dice cosa fare mese per mese, con parole semplici. Chi ha già esperienza lo usa per organizzare meglio lo spazio e non dimenticare le semine.</p></details>
+      <details><summary>Le date valgono per la mia zona?</summary><p>Il calendario cambia in base alla zona che scegli: Nord, Centro, Sud e isole, oppure montagna. Sono indicazioni medie: se la tua primavera è più fredda del solito, aspetta qualche giorno in più per i trapianti.</p></details>
+      <details><summary>Posso cambiare il piano dopo averlo scaricato?</summary><p>Sì. Il piano resta salvato sul tuo telefono: puoi cambiare ortaggi o misure e riscaricarlo quando vuoi con lo stesso codice, anche per fare l'orto d'autunno.</p></details>
+      <details><summary>Dove finiscono i miei dati?</summary><p>Da nessuna parte. Il piano viene creato direttamente sul tuo telefono o computer: noi non riceviamo e non salviamo niente.</p></details>
+      <details><summary>Ho cambiato telefono: devo pagare di nuovo?</summary><p>No. Apri il sito sul nuovo telefono, rifai le scelte e inserisci lo stesso codice.</p></details>
+      <details><summary>E se qualcosa non va?</summary><p>Vedi il piano completo prima di pagare, quindi sai esattamente cosa ricevi. Se hai un problema con il codice o con il download, <a href="#" data-open-help="report">segnalalo qui</a> e lo risolviamo subito su WhatsApp.</p></details>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="logo" style="color:#fff">Orto <span style="color:var(--sun)">Pronto</span></div>
+    <div>Il piano del tuo orto in 2 minuti, dal telefono. Progetto di un privato, vendita occasionale di contenuti digitali.</div>
+    <div class="foot-links"><a href="#" data-open-help>❓ Guida e aiuto</a><a href="#" data-open-help="report">⚠️ Segnala un problema</a><a href="#faq">Domande frequenti</a><a href="#" data-open-pay>Inserisci il codice</a></div>
+    <div id="footContact"></div>
+    <div class="small" style="color:#a9c09d">Il contenuto digitale è disponibile subito dopo l'attivazione del codice: con l'utilizzo del codice il diritto di recesso non si applica (art. 59 Codice del Consumo). Le indicazioni di semina sono medie per zona e possono variare con il meteo dell'anno. Nessun cookie: contiamo solo quante persone visitano il sito, in forma anonima.</div>
+  </div>
+</footer>
+
+<div class="mbar" id="mbar"><a class="btn btn-main" href="#crea" id="mbarCta">🌱 Crea il piano gratis</a><button type="button" class="btn btn-ghost" id="mbarPrev" style="display:none;flex:0 0 auto">👁 Anteprima</button><button type="button" class="btn btn-main" id="mbarNext" style="display:none">Avanti →</button></div>
+
+<div class="modal wide" id="prevModal" role="dialog" aria-modal="true">
+  <div class="box" style="padding:18px 14px 20px;background:#ece6d8">
+    <button class="x" type="button" data-close aria-label="Chiudi">×</button>
+    <h3 style="margin:6px 50px 12px 4px">Anteprima del piano</h3>
+    <div class="pages" id="pagesP" style="padding:0;background:transparent"><div class="loading on"><div class="spin"></div>Preparo l'anteprima…</div></div>
+    <button type="button" class="btn btn-main" style="width:100%;margin-top:12px" data-goto="4" data-close>Vai al download →</button>
+  </div>
+</div>
+
+<div class="modal" id="payModal" role="dialog" aria-modal="true">
+  <div class="box">
+    <button class="x" type="button" data-close aria-label="Chiudi">×</button>
+    <h2 style="font-size:1.5rem;margin-right:44px">Sblocca il piano del tuo orto</h2>
+    <div class="paybox"><div class="payrow"><span>Prezzo</span><b>6,90 € · una volta sola</b></div><div class="small" style="margin-top:6px">Niente abbonamenti. Paghi con PayPal o bonifico.</div></div>
+    <ol class="steps-mini">
+      <li>Premi il tasto verde: si apre <b>WhatsApp</b> con il messaggio già scritto</li>
+      <li>Paghi <b>6,90€</b> con <b>PayPal</b> o <b>bonifico</b></li>
+      <li>Ricevi il <b>codice</b> su WhatsApp, lo inserisci qui sotto e scarichi il piano</li>
+    </ol>
+    <div class="field" style="margin:14px 0 0"><span class="lbl">Come preferisci pagare?</span><div class="seg" id="payWay"><button type="button" data-v="paypal" class="on">PayPal</button><button type="button" data-v="bonifico">Bonifico</button></div></div>
+    <a class="btn btn-green" id="btnWa" style="width:100%;margin-top:14px" target="_blank" rel="noopener"><svg viewBox="0 0 32 32" width="22" height="22" aria-hidden="true"><path fill="#fff" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.9-1.6l-.4-.3-3.8 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.8-3.8-1.8-5.9C5 9.9 9.9 5.1 16 5.1s11 4.8 11 10.7-4.9 10.6-11 10.6zm6-7.9c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.7-1.7-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6l-1-2.5c-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.3 1.4 3.6c.2.2 2.4 3.7 5.8 5.1 2.9 1.1 3.5.9 4.1.8.6-.1 2-.8 2.3-1.6.3-.8.3-1.5.2-1.6-.1-.1-.3-.2-.6-.3z"/></svg> Paga tramite WhatsApp</a>
+    <div id="ppBox">
+      <div class="or">oppure paga subito</div>
+      <a class="btn btn-pp" id="btnPP" style="width:100%" target="_blank" rel="noopener">Paga 6,90€ con PayPal</a>
+      <p class="small" style="margin:8px 0 0;text-align:center">Dopo il pagamento <a href="#" id="btnWaPaid" target="_blank" rel="noopener">mandaci la conferma su WhatsApp</a>: ti rispondiamo con il codice.</p>
+    </div>
+    <p class="small" style="text-align:center;margin:12px 0 0">Rispondiamo dalle 9 alle 22, di solito in pochi minuti.</p>
+    <hr class="sep">
+    <div class="field" style="margin:0"><label for="codeIn">Hai il codice? Inseriscilo qui</label>
+      <div class="code-in"><input type="text" id="codeIn" placeholder="OR-XXXX-XXXX" maxlength="20" autocomplete="off"><button class="btn btn-main" type="button" id="btnCode">Attiva</button></div>
+      <div class="msg" id="codeMsg"></div>
+      <p class="small" style="margin:2px 0 0">Il codice non funziona o non è arrivato? <a href="#" data-open-help="report" data-type="Il codice non funziona">Segnala un problema</a></p>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="helpModal" role="dialog" aria-modal="true">
+  <div class="box">
+    <button class="x" type="button" data-close aria-label="Chiudi">×</button>
+    <h2 style="font-size:1.5rem;margin-right:44px">❓ Guida e aiuto</h2>
+    <p class="small" style="margin:2px 0 14px">Tutto quello che serve, in pochi passi.</p>
+    <div class="help-list">
+      <details open><summary>1. Come creo il piano</summary><ol><li>Vai su <a href="#crea" data-close>Crea il piano del tuo orto</a></li><li>Scegli la tua zona (Nord, Centro, Sud o montagna)</li><li>Scrivi le misure dell'orto, oppure quanto è grande il balcone</li><li>Tocca gli ortaggi che vuoi e guarda l'anteprima</li></ol></details>
+      <details><summary>2. Come misuro l'orto</summary><ul><li>Conta i passi lungo i due lati: un passo normale è circa 70–80 cm</li><li>Se l'orto non è rettangolare, metti le misure del rettangolo più grande che ci sta dentro</li><li>Se hai più aiuole separate, fai un piano per ognuna</li></ul></details>
+      <details><summary>3. Come pago</summary><ol><li>Premi <b>«Paga tramite WhatsApp»</b>: si apre la chat con il messaggio già scritto</li><li>Paghi 6,90€ con <b>PayPal</b> o <b>bonifico</b></li><li>Ti mandiamo il <b>codice</b> su WhatsApp appena vediamo il pagamento</li></ol></details>
+      <details><summary>4. Come uso il codice</summary><ol><li>Premi <b>«Scarica il piano»</b> (o <a href="#" data-open-pay>inseriscilo qui</a>)</li><li>Scrivi il codice (es. OR-AB12-CD34) e premi <b>Attiva</b></li><li>Premi di nuovo «Scarica il piano»</li></ol><p>Il codice vale per sempre: cambi e riscarichi quando vuoi. Su un altro telefono basta reinserirlo.</p></details>
+      <details><summary>5. Dove trovo il PDF e come lo stampo</summary><ul><li><b>Android:</b> app «File» o «Download»</li><li><b>iPhone:</b> app «File» › Download (o l'icona ⬇️ di Safari)</li><li><b>Computer:</b> cartella Download</li><li><b>Per stamparlo:</b> mandalo a te stesso su WhatsApp o per email e stampalo in copisteria o in tabaccheria, su fogli A4</li></ul></details>
+      <details><summary>Il download non parte</summary><ul><li>Se hai aperto il link da <b>Facebook o Instagram</b>, tocca ⋮ o ⋯ in alto e scegli «Apri nel browser»</li><li>Aspetta qualche secondo: il PDF si prepara sul tuo telefono</li><li>Se ancora non va, segnalacelo qui sotto</li></ul></details>
+    </div>
+    <div class="report" id="reportBox">
+      <h3>⚠️ Segnala un problema</h3>
+      <p class="small" style="margin:0">Ti rispondiamo su WhatsApp, di solito in pochi minuti (dalle 9 alle 22).</p>
+      <select id="repType" aria-label="Tipo di problema"><option>Ho pagato ma non ho ricevuto il codice</option><option>Il codice non funziona</option><option>Il PDF non si scarica</option><option>Il piano non si vede bene</option><option>Ho una domanda sull'orto</option><option>Altro</option></select>
+      <textarea id="repText" maxlength="500" placeholder="Raccontaci in breve cosa succede (facoltativo)" style="min-height:80px"></textarea>
+      <a class="btn btn-green" id="btnReport" style="width:100%;margin-top:10px" target="_blank" rel="noopener">💬 Invia su WhatsApp</a>
+    </div>
+  </div>
+</div>
+
+<script>
+/* ================= ORTAGGI =================
+   Calendario di riferimento: Centro Italia. Ogni finestra è [da, a, tipo] (mesi 1-12, può scavalcare l'anno).
+   tipo: P = semina/trapianto di primavera (al Nord si parte più tardi, al Sud prima)
+         A = semina/trapianto di fine estate-autunno (al Nord si chiude prima, al Sud dopo)
+         X = come A ma solo Centro e Sud (al Nord e in montagna d'inverno gela)
+         H = raccolta degli ortaggi estivi (al Sud dura di più, in montagna meno)
+         F = uguale ovunque
+   sp = distanza tra le piante sulla fila (cm) · ri = distanza tra le file (cm)
+   h  = 3 alta (va a nord), 2 media, 1 bassa, 0 strisciante (va a sud, può uscire dal bordo)
+   pp = piante a persona · s = stagione (E primavera-estate, I autunno-inverno)
+   v  = vaso: t tipo, d diametro/lunghezza cm, l litri, n piante per contenitore
+*/
+const VEG = [
+ {id:"pomodoro",n:"Pomodoro",e:"🍅",k:"Po",c:"#d64032",f:"sol",h:3,sp:50,ri:90,pp:4,s:"E",
+  sem:[[2,3,"P"]],tra:[[4,5,"P"]],rac:[[7,9,"H"]],v:{t:"vaso",d:40,l:30,n:1},
+  ok:["basilico","carota","cipolla","aglio","prezzemolo","lattuga"],no:["patata","finocchio","cetriolo"],
+  tip:"Metti subito il tutore (canna o paletto) al trapianto e togli i getti che nascono tra fusto e foglie (le «femminelle»). Annaffia al piede, mai sulle foglie."},
+ {id:"zucchina",n:"Zucchina",e:"🥒",k:"Zu",c:"#3f8f3a",f:"cuc",h:2,sp:90,ri:100,pp:1,s:"E",
+  sem:[[3,4,"P"]],dir:[[4,5,"P"]],tra:[[4,5,"P"]],rac:[[6,9,"H"]],v:{t:"vaso",d:50,l:40,n:1},
+  ok:["fagiolino","lattuga","cipolla"],no:["patata"],
+  tip:"Una pianta produce tantissimo: raccogli le zucchine quando sono lunghe 15–20 cm, così la pianta continua a farne."},
+ {id:"peperone",n:"Peperone",e:"🫑",k:"Pe",c:"#e0a020",f:"sol",h:2,sp:40,ri:60,pp:2,s:"E",
+  sem:[[2,3,"P"]],tra:[[5,5,"P"]],rac:[[7,10,"H"]],v:{t:"vaso",d:30,l:15,n:1},
+  ok:["basilico","carota","cipolla","lattuga","pomodoro"],no:["finocchio","fagiolino"],
+  tip:"Ama il caldo: trapiantalo solo quando le notti restano sopra i 12–15 °C. Un tutore corto evita che i rami si spezzino col peso."},
+ {id:"melanzana",n:"Melanzana",e:"🍆",k:"Me",c:"#6b3fa0",f:"sol",h:2,sp:50,ri:70,pp:2,s:"E",
+  sem:[[2,3,"P"]],tra:[[5,5,"P"]],rac:[[7,9,"H"]],v:{t:"vaso",d:35,l:20,n:1},
+  ok:["fagiolino","basilico","lattuga"],no:["patata","finocchio"],
+  tip:"È la più freddolosa: aspetta il caldo vero per trapiantarla. Raccoglila quando la buccia è ancora lucida."},
+ {id:"peperoncino",n:"Peperoncino",e:"🌶️",k:"Pc",c:"#b3201c",f:"sol",h:2,sp:40,ri:50,pp:.5,s:"E",
+  sem:[[2,3,"P"]],tra:[[5,5,"P"]],rac:[[7,10,"H"]],v:{t:"vaso",d:25,l:10,n:1},
+  ok:["basilico","carota","pomodoro"],no:["finocchio"],
+  tip:"Più soffre un po' la sete a fine estate, più i frutti diventano piccanti. Sta benissimo anche in vaso."},
+ {id:"cetriolo",n:"Cetriolo",e:"🥒",k:"Ce",c:"#1f6b3a",f:"cuc",h:2,sp:40,ri:90,pp:1,s:"E",
+  sem:[[3,4,"P"]],dir:[[5,6,"P"]],tra:[[5,5,"P"]],rac:[[6,9,"H"]],v:{t:"vaso",d:35,l:20,n:1},
+  ok:["fagiolino","lattuga","piselli"],no:["patata","pomodoro"],
+  tip:"Fallo arrampicare su una rete alta 1,5 m: occupa meno spazio e i cetrioli restano puliti."},
+ {id:"fagiolino",n:"Fagiolino nano",e:"🫘",k:"Fg",c:"#5aa02c",f:"leg",h:1,sp:10,ri:50,pp:10,s:"E",
+  dir:[[4,7,"P"]],rac:[[6,9,"H"]],v:{t:"fioriera",d:60,l:25,n:8},
+  ok:["carota","cetriolo","zucchina","melanzana","patata","lattuga","bietola"],no:["aglio","cipolla","finocchio","peperone"],
+  tip:"Semina direttamente in terra, 2–3 semi ogni 10 cm. Se semini una fila ogni 3 settimane hai fagiolini fino a settembre."},
+ {id:"basilico",n:"Basilico",e:"🌿",k:"Ba",c:"#2e9e5b",f:"lam",h:1,sp:25,ri:30,pp:2,s:"E",
+  sem:[[3,4,"P"]],dir:[[5,6,"P"]],tra:[[5,6,"P"]],rac:[[6,9,"H"]],v:{t:"vaso",d:20,l:4,n:3},
+  ok:["pomodoro","peperone","peperoncino","melanzana"],no:[],
+  tip:"Taglia sempre le cime e togli i fiori appena spuntano: la pianta fa più foglie e dura fino all'autunno."},
+ {id:"melone",n:"Melone",e:"🍈",k:"Ml",c:"#e8a33d",f:"cuc",h:0,sp:80,ri:150,pp:1,s:"E",
+  sem:[[3,4,"P"]],tra:[[5,5,"P"]],rac:[[7,8,"H"]],v:null,
+  ok:["lattuga","fagiolino"],no:["patata","cetriolo"],
+  tip:"Spunta la pianta dopo la 4ª–5ª foglia per avere più rami e più meloni. Metti una tavoletta sotto ai frutti."},
+ {id:"anguria",n:"Anguria",e:"🍉",k:"An",c:"#c93a4a",f:"cuc",h:0,sp:100,ri:180,pp:.5,s:"E",
+  sem:[[4,4,"P"]],tra:[[5,5,"P"]],rac:[[7,8,"H"]],v:null,
+  ok:[],no:["patata"],
+  tip:"Vuole tanto sole e tanto spazio. È matura quando il viticcio vicino al frutto si secca e il suono è «sordo»."},
+ {id:"zucca",n:"Zucca",e:"🎃",k:"Zc",c:"#e07b1f",f:"cuc",h:0,sp:120,ri:200,pp:.5,s:"E",
+  sem:[[4,4,"P"]],dir:[[4,5,"P"]],tra:[[5,5,"P"]],rac:[[9,10,"F"]],v:null,
+  ok:["fagiolino"],no:["patata"],
+  tip:"Mettila al bordo dell'orto: i suoi rami lunghi possono uscire fuori senza rubare spazio agli altri."},
+ {id:"patata",n:"Patata",e:"🥔",k:"Pa",c:"#a5773f",f:"sol",h:2,sp:35,ri:70,pp:8,s:"E",
+  dir:[[3,4,"P"]],rac:[[6,9,"F"]],v:{t:"sacco",d:40,l:40,n:3},
+  ok:["fagiolino","fave"],no:["pomodoro","melanzana","zucchina","cetriolo","melone","anguria","zucca"],
+  tip:"Pianta i tuberi a 10 cm di profondità. Quando le piante sono alte 20 cm rincalza: copri la base con la terra."},
+ {id:"lattuga",n:"Lattuga",e:"🥬",k:"La",c:"#7cc242",f:"ast",h:1,sp:30,ri:30,pp:6,s:"EI",
+  sem:[[2,3,"P"],[8,9,"A"]],tra:[[3,5,"P"],[9,10,"A"]],rac:[[4,7,"F"],[10,12,"F"]],v:{t:"fioriera",d:60,l:25,n:4},
+  ok:["carota","ravanello","cipolla","fragola","pomodoro","cetriolo","finocchio"],no:["prezzemolo"],
+  tip:"Semina o trapianta poche piante ogni 3–4 settimane: così hai insalata sempre fresca invece che tutta insieme."},
+ {id:"rucola",n:"Rucola",e:"🌱",k:"Ru",c:"#4d8b31",f:"cru",h:1,sp:5,ri:20,pp:15,s:"EI",
+  dir:[[3,5,"P"],[8,10,"A"]],rac:[[4,6,"F"],[9,12,"F"]],v:{t:"fioriera",d:60,l:20,n:20},
+  ok:["lattuga","carota"],no:[],
+  tip:"Si semina a spaglio o in fila e si raccoglie dopo un mese. In piena estate va in fiore: meglio primavera e autunno."},
+ {id:"spinaci",n:"Spinaci",e:"🥬",k:"Sp",c:"#2f6b2a",f:"che",h:1,sp:10,ri:30,pp:10,s:"I",
+  dir:[[2,3,"P"],[9,10,"A"]],rac:[[4,5,"F"],[11,3,"F"]],v:{t:"fioriera",d:60,l:25,n:10},
+  ok:["fragola","ravanello","fave","cavolfiore","broccolo","cavolonero"],no:["bietola"],
+  tip:"Amano il fresco: seminati a settembre si raccolgono per tutto l'inverno, foglia dopo foglia."},
+ {id:"bietola",n:"Bietola da taglio",e:"🥬",k:"Bi",c:"#9c2f4a",f:"che",h:1,sp:30,ri:40,pp:3,s:"EI",
+  dir:[[3,6,"P"],[8,9,"A"]],rac:[[5,12,"F"]],v:{t:"fioriera",d:60,l:25,n:3},
+  ok:["cipolla","lattuga","fagiolino","cavolfiore","broccolo","cavolonero"],no:["spinaci"],
+  tip:"Taglia le foglie esterne a 3 cm da terra: ricresce e ti dà verdura per mesi."},
+ {id:"prezzemolo",n:"Prezzemolo",e:"🌿",k:"Pz",c:"#3aa35a",f:"omb",h:1,sp:15,ri:25,pp:2,s:"EI",
+  dir:[[2,5,"P"],[8,9,"A"]],rac:[[5,12,"F"]],v:{t:"vaso",d:20,l:4,n:1},
+  ok:["pomodoro"],no:["lattuga"],
+  tip:"I semi ci mettono anche 3–4 settimane a spuntare: tienili sempre umidi e non perdere la pazienza."},
+ {id:"carota",n:"Carota",e:"🥕",k:"Ca",c:"#ec7a1c",f:"omb",h:1,sp:5,ri:30,pp:30,s:"EI",
+  dir:[[2,7,"P"]],rac:[[5,11,"F"]],v:{t:"fioriera",d:60,l:30,n:20},
+  ok:["cipolla","aglio","lattuga","pomodoro","ravanello","piselli"],no:[],
+  tip:"Terra soffice e senza sassi, altrimenti vengono storte. Quando sono alte 5 cm diradale a una ogni 5 cm."},
+ {id:"ravanello",n:"Ravanello",e:"🌱",k:"Ra",c:"#d6336c",f:"cru",h:1,sp:4,ri:15,pp:20,s:"EI",
+  dir:[[2,5,"P"],[8,10,"A"]],rac:[[3,6,"F"],[9,11,"F"]],v:{t:"fioriera",d:60,l:15,n:20},
+  ok:["lattuga","carota","spinaci","piselli"],no:[],
+  tip:"Il più veloce dell'orto: pronto in 25–30 giorni. Seminane un po' ogni 2 settimane."},
+ {id:"cipolla",n:"Cipolla",e:"🧅",k:"Ci",c:"#b5651d",f:"lil",h:1,sp:10,ri:30,pp:12,s:"E",
+  sem:[[1,2,"P"]],tra:[[3,4,"P"]],rac:[[6,8,"F"]],v:{t:"fioriera",d:60,l:20,n:10},
+  ok:["carota","lattuga","pomodoro","bietola","fragola","peperone","zucchina"],no:["fagiolino","fave","piselli"],
+  tip:"Più semplice ancora: pianta i bulbilli (le cipolline già pronte) tra febbraio e aprile, con la punta appena fuori dalla terra."},
+ {id:"aglio",n:"Aglio",e:"🧄",k:"Ag",c:"#8d8a7a",f:"lil",h:1,sp:12,ri:30,pp:10,s:"I",
+  dir:[[10,12,"A"],[2,2,"P"]],rac:[[6,7,"F"]],v:{t:"fioriera",d:60,l:20,n:8},
+  ok:["pomodoro","carota","fragola","lattuga"],no:["fagiolino","fave","piselli","cavolfiore","broccolo","cavolonero"],
+  tip:"Pianta gli spicchi con la punta in su, a 3–4 cm di profondità. Si raccoglie quando le foglie ingialliscono."},
+ {id:"fragola",n:"Fragola",e:"🍓",k:"Fr",c:"#e03a4e",f:"ros",h:1,sp:30,ri:40,pp:5,s:"E",
+  tra:[[3,4,"P"],[9,10,"A"]],rac:[[5,7,"H"]],v:{t:"fioriera",d:60,l:25,n:4},
+  ok:["lattuga","spinaci","aglio","cipolla"],no:["cavolfiore","broccolo","cavolonero"],
+  tip:"Metti paglia sotto le piante: le fragole restano pulite e la terra non si secca. Dura 3 anni nello stesso posto."},
+ {id:"cavolfiore",n:"Cavolfiore",e:"🥦",k:"Cv",c:"#c9b98a",f:"cru",h:2,sp:60,ri:70,pp:2,s:"I",
+  sem:[[5,7,"A"]],tra:[[7,8,"A"]],rac:[[10,2,"F"]],v:{t:"vaso",d:45,l:35,n:1},
+  ok:["lattuga","bietola","spinaci"],no:["fragola","aglio"],
+  tip:"Quando la «palla» bianca si vede, legale sopra le foglie esterne: resta bianca e tenera."},
+ {id:"broccolo",n:"Broccolo",e:"🥦",k:"Br",c:"#2f7d4f",f:"cru",h:2,sp:50,ri:70,pp:2,s:"I",
+  sem:[[6,7,"A"]],tra:[[7,9,"A"]],rac:[[10,3,"F"]],v:{t:"vaso",d:40,l:30,n:1},
+  ok:["lattuga","bietola","spinaci"],no:["fragola","aglio"],
+  tip:"Dopo aver tagliato la testa centrale, la pianta fa tanti broccoletti laterali per settimane."},
+ {id:"cavolonero",n:"Cavolo nero",e:"🥬",k:"Cn",c:"#2d4b3a",f:"cru",h:2,sp:50,ri:70,pp:2,s:"I",
+  sem:[[5,7,"A"]],tra:[[7,9,"A"]],rac:[[10,3,"F"]],v:{t:"vaso",d:35,l:25,n:1},
+  ok:["lattuga","bietola","spinaci"],no:["fragola","aglio"],
+  tip:"Diventa più buono dopo le prime gelate. Raccogli le foglie dal basso: la pianta cresce in alto come una palma."},
+ {id:"finocchio",n:"Finocchio",e:"🌿",k:"Fi",c:"#9ec95a",f:"omb",h:1,sp:25,ri:40,pp:4,s:"I",
+  sem:[[6,7,"A"]],dir:[[7,8,"A"]],tra:[[8,9,"A"]],rac:[[10,1,"F"]],v:{t:"fioriera",d:60,l:25,n:3},
+  ok:["lattuga","radicchio"],no:["pomodoro","fagiolino","peperone","melanzana","peperoncino"],
+  tip:"Quando il grumolo è grosso come una pallina da tennis, rincalzalo con la terra: diventa bianco e dolce."},
+ {id:"radicchio",n:"Radicchio",e:"🥬",k:"Rd",c:"#8e1f45",f:"ast",h:1,sp:25,ri:35,pp:4,s:"I",
+  dir:[[6,8,"A"]],tra:[[8,9,"A"]],rac:[[10,2,"F"]],v:{t:"fioriera",d:60,l:25,n:4},
+  ok:["finocchio","lattuga"],no:[],
+  tip:"Resiste al freddo: anzi, con le prime brine diventa più rosso e meno amaro."},
+ {id:"fave",n:"Fave",e:"🫛",k:"Fv",c:"#6c9a3c",f:"leg",h:2,sp:20,ri:50,pp:8,s:"I",
+  dir:[[10,12,"X"],[2,3,"P"]],rac:[[4,6,"F"]],v:{t:"fioriera",d:60,l:30,n:6},
+  ok:["patata","lattuga","spinaci"],no:["aglio","cipolla"],
+  tip:"Quando compaiono i primi baccelli spunta la cima della pianta: fermi gli afidi neri e i baccelli crescono meglio."},
+ {id:"piselli",n:"Piselli",e:"🫛",k:"Pi",c:"#4f9d3a",f:"leg",h:3,sp:5,ri:50,pp:15,s:"I",
+  dir:[[10,11,"X"],[2,3,"P"]],rac:[[4,6,"F"]],v:{t:"fioriera",d:60,l:30,n:12},
+  ok:["carota","ravanello","lattuga","cetriolo"],no:["aglio","cipolla"],
+  tip:"Dagli una rete o dei rametti a cui aggrapparsi. Raccogli spesso: più ne raccogli, più ne fa."}
+];
+
+/* famiglie: servono per la rotazione dell'anno prossimo */
+const FAM={sol:"Solanacee (pomodoro, peperone, melanzana, patata)",cuc:"Cucurbitacee (zucchina, cetriolo, melone, zucca)",leg:"Leguminose (fagiolini, fave, piselli)",
+  ast:"Insalate (lattuga, radicchio)",cru:"Cavoli e crucifere (cavoli, rucola, ravanelli)",che:"Bietole e spinaci",omb:"Ombrellifere (carota, finocchio, prezzemolo)",
+  lil:"Agli e cipolle",lam:"Aromatiche (basilico)",ros:"Fragole"};
+/* chi viene dopo chi, nello stesso posto, l'anno successivo */
+const ROT={sol:"leg",cuc:"lil",leg:"cru",cru:"omb",omb:"cuc",lil:"sol",ast:"sol",che:"cuc",lam:"leg",ros:"leg"};
+
+const ZONE={
+  N:{n:"Nord",es:"es. Milano, Torino, Venezia, Bologna, Genova"},
+  C:{n:"Centro",es:"es. Firenze, Roma, Ancona, Perugia, Pescara"},
+  S:{n:"Sud e isole",es:"es. Napoli, Bari, Reggio C., Palermo, Cagliari"},
+  M:{n:"Montagna o zona fredda",es:"sopra i 600 m o dove gela spesso"}
+};
+
+const MESI=["Gennaio","Febbraio","Marzo","Aprile","Maggio","Giugno","Luglio","Agosto","Settembre","Ottobre","Novembre","Dicembre"];
+const MESI3=["Gen","Feb","Mar","Apr","Mag","Giu","Lug","Ago","Set","Ott","Nov","Dic"];
+
+/* lavori generali del mese (valgono per tutti) */
+const LAVORI={
+ 1:"Prepara il piano e compra i semi. Se il terreno non è gelato, vanga e aggiungi letame maturo o compost.",
+ 2:"Prepara il semenzaio al caldo (vicino a una finestra, sopra i 18–20 °C) per pomodori, peperoni e melanzane.",
+ 3:"Zappa e livella le aiuole. Proteggi le prime semine con tessuto non tessuto se torna il freddo.",
+ 4:"Pianta tutori e reti prima dei trapianti. Comincia a togliere le erbacce quando sono piccole.",
+ 5:"Trapianta gli ortaggi estivi nel pomeriggio e annaffia subito. Metti la pacciamatura (paglia) per tenere l'umidità.",
+ 6:"Annaffia la mattina presto o la sera, al piede delle piante. Togli le femminelle ai pomodori.",
+ 7:"Nelle settimane più calde annaffia tutti i giorni. Raccogli spesso: le piante producono di più.",
+ 8:"Semina e trapianta l'orto d'autunno nei posti che si liberano. Ombreggia le piantine giovani.",
+ 9:"Raccogli gli ultimi ortaggi estivi e conserva i semi delle piante migliori.",
+ 10:"Pulisci le aiuole vuote dai residui malati. Pianta aglio, fave e piselli dove il clima lo permette.",
+ 11:"Proteggi gli ortaggi invernali dalle gelate con tessuto non tessuto. Spargi compost sulle aiuole vuote.",
+ 12:"Riposo per l'orto: pulisci e affila gli attrezzi, segna cosa è andato bene quest'anno."
+};
+
+</script>
+<script>
+/* ============ CONFIGURAZIONE ============ */
+const CONFIG = {
+  prezzo: "6,90",
+  whatsapp: "393801707367",                 // numero con 39 davanti
+  paypal: "https://paypal.me/AdamAbdalla7/6.90EUR"
+};
+/* ======================================= */
+const SALT="ortopronto-2026-v1", ITER=120000;
+const HASHES=new Set(["060c286d395653385ceb964182edd52f", "e70113470d6ca4f99e26c78e1f26655a", "80f2d46c8c228a1c9180e8fce01839da", "195eaed1484119d0e2a31f3d4ef64951", "dcf4a36eb7f4e1b279c9672e97dbf95d", "e71fca3d3dfbc6db0f6f514601a968e0", "4f23a97c042bac161ffcebfc218b20b3", "79ddaa2395c609f2b2d7b30fa77aafa3", "a3295266919da744edbbb532eb5a9275", "e126b9132da839d9c36419fccd604189", "0d6fcbda58423a2a84ce31c8219e64aa", "354add4a0eb45b93d9c73e0bdea5ce51", "b35548e16aa84195bdaf93f8df2cb506", "f8e506098d2f252ea8100fb9c9c88b30", "d9e85ea90f68172694e2e9d2fff8db77", "02842281c3266af0c7a599ecd0ade300", "ffeca9bd9944a47be1202e406c27a050", "fd2ac55b42d216dec9564e9136badf73", "7987cf53d25e71b1ccd67aba82cb069a", "13b3f2e2d1474265119358204738139b", "a1fe37cba54e25fdb90271256895e8af", "6696d2cfe488a25be1986463e90caf13", "e787ba97be8b3be6f8bb8418c67a6c6d", "e769ab3bbf26a343be4ccf6d482472c9", "b2499289b1fc7e8503ce34f7f317e320", "6da8079b9e31be333a3e2c5ab7bbbd2d", "e29e87ce75c63389c82eaf6a08a9a9c1", "e0fe85515dc1c12dad36af0b372bea42", "cd1148a05295ca906a1c1a87f41e878e", "4e9e1cc792bb5316ea72d7b9dc8ff2fe", "b34f5c17fd0e066275da213cf3da6832", "5004f756cc807d681e80b1403b415e36", "c444b2c08db3bab3ccbdd6f63b414bf5", "bd1348812e0fd52b1fdec77e2352a2e3", "6bc14204aa1dfe4d77a1dcd777aff72e", "606595deefc83d9ffc3ae3e56d1e314e", "769dc61811aba0a31f59b2bebcef20d4", "b64044c67334dc584c6d65be0ceb00e8", "4f56afc3e5b644c98a68b1dfb414775a", "fe1f66f9db8b7f84aeac4238c6073158", "3c8ca93d4bd33f1abe29fb09506eb750", "6ce3eb683899e2522893f9f037374757", "468f06b8152b7e6abdc4c12080c41dc8", "73b44785997403b8f020617de8eeb2fb", "bcef33f4d792e10cb60204b8fcc9467d", "7d4935a3e89d8b2e8506f9c80659e7db", "c6c3545bff4d34596c4e44e7c1bb8b4e", "84875d8ea704f59ddce0a9af27f49f0b", "ccdcb67746605fda0874b8aea520386c", "160ede483d67691d01bf7ea76d93e1d3", "740e7e5aeec07675218494518563f588", "ce7ef2d00ff5c211470ce525d08028f0", "8fc64c68310d26829670c73ddf32e814", "85c8182e52f4710a264e7bc346b875c8", "98dc2d34a0c6e285a12a0d3a6a546728", "63c669617d554591fc7aa46e52c056c4", "8d2010ba76e44b37959e87e1eba8f1bf", "c8d3c082a869dff0b59b025b1113478f", "43a276b3c79210e735c210b337f4595d", "95f40090e3a3fc8902db62a5610090fa", "af49f640fd327b0d122a3f7068677c13", "035baa5688d0898abeddf6878893b061", "47023271bb2780e37c8f9874e53aa24b", "ad022bf7aa2fdcb54cd9fc5e5b87ab19", "ca3c6ef45256fed3ce48c931dad6a69e", "e20be4fa7757857624c0048e65db573c", "245d86677978fc8e653de9117649ab4d", "5b572c52b6419560649a97051e29ec98", "8d2a9e89825eee780f2b8095761beea6", "2627ced19140dbf34a48aef2a59c1d63", "15020c711e5ab8d01f58647d97801dd9", "615f18f64a5752cda84d9462b514e556", "6496e2033d0f9d049637714e79ee6e46", "5e946998bc5566d17becf6a13accc913", "19d3a4415609e62a4438807079f6b230", "a24aa4ba832395e1f4dc2f3753d27202", "70ae779473c804d08c2a400a8f22eb06", "a44793c5884fab63df146f11dd718a4b", "5f0fbc18ceca0e4fab3c2c90c233fb7e", "14e5771a6a83b2cf37e901ab54ead96d", "161bcbf12f653e8b17bf763ebb35a813", "b149c2e9333026f4f31910aa78baea96", "7504529cb2d350bdcb141e04776cce8b", "cd6d2218925279ef3b3fec4745e1b76d", "6c24038f0a0cf416db317862154ce067", "fccb99b576b697871ff91b1bb7e063a6", "f16d2490d52aa5e5dd8beb421ba12491", "9b1a3e07ca60ba420785fcd0de9c1284", "b804b34431dc011168617845d727477c", "f54fad6941dd7ea62d38c4b188908cad", "632dbfcd62ff174f9f99c723b1e60207", "bbfd9dd71af7d2a0ffd627c315120d51", "de4e65e96e064ef8e6923eefb09dcb9a", "4f543a7fe5f4373debcfe43c101da16a", "1e4fc64568c52adcc05e77057d25a5ea", "cb75cef4c03db84e3109039052595464", "3e8edf139481d257f5aa8ab0d6a0f510", "e1e273ee20a97aa8ef5cdbb84e0f49b6", "73ffc05c371892a036caed1f7818f07b", "a194e09b300a1ada435c99f5939d51b6", "f1c312db9845ed143c77e9e527f5489f", "59f36a52f10f556d587a10b418da8e78", "b1f704f016f0e9ccfd6b34c7682dc33c", "84a6b3c0c8a673f72a461a27d3ee4f51", "451aab8391641106f4cf8c56ae53ff50", "917758ab2d60dce4b2911d19f8b0a2a1", "3de25582ae865a85e427938612dc8dae", "c17dbffd1113835dc2f4f2980df19f95", "a65178ec71d1b4aea040421b70e6f4b8", "f1f819752f7d1a4e89bcef3c69b4ea81", "49e3d8985eb9fb3918f002b799bdc53f", "70060dd914d95c657f4245d3906f85f7", "5db195acd9625ae82ec10d14de4b4c25", "14e08a99ffdf93fa63e4762980522b2b", "52e83acc30dbb092a6e6d5ebff7fd64b", "4722309b05b12891a5265a980a77f372", "8bd7d156919eefbe8a6e79df040710b3", "ea12b0f8a88a7456b904a0378bfa95d4", "90912e06a90d427b3568b55fe764d2f4", "5e179a906d128c25666cb48d96ba46bf", "aa4a6ee0186a7b75cbe528a7e1e8461b", "c0d0be57f154525cb41acc18386933b7", "a6c5a8cde36eeaeaba86ed5dab3e8b79", "bc105d3b01726af2751b0d94aea58d64", "1e239d9f96b33612c44ca451100a7b0e", "195bf26bf79a91ad138eea7812aa6caf", "cf201508aeef342ead50af551049f600", "705d8a9029bedc1b1b35fd3904d8ae6b", "d532a8d11410583a372e2d93a3358d0b", "c6d295b78ed25f9a9dfcfd57e9db4bd7", "e23d35238b49920ab5c881a65b900cc6", "148efdcb5a4616e753cdb6347e9ceaa8", "525f3750b9ef955caa537f81232bd857", "d1bb2c353ab1cf6b3bd225777c5400ba", "8a3cd03f8e8c88b69799aecbf711e334", "3d767ea69b28f0c03796eecddf4a5c1a", "f989d1cd6398af1729e9d49aad0d7ac2", "575417f3d8654791bdc956770cd66732", "2a5607f0ff21d75012b5cbbc573a72d6", "9d7b25890e8671440909a82bd801d801", "c8d1cd98cfe51638b97cdf9cdd97190c", "50462bc25a279b80045313b2fa1cda1f", "48f4ca0a4c1cfa6dccffddc5c3d76083", "ea308de4698eb746b05c277566709d75", "326920cedcf496b7377e868a8811eaf0", "8107c3f016ffb5a6f5c69bc48b4c19ec", "1fa8d8d382bf8fdbd72fddde62a97ed8", "47f0ee28645c12df12001da0e25df576", "b674add66c1bcc287754a8f364483663", "06355d49c817cc05539d74aff4780ccb", "c119155a1f9e9d7ca9531da2e46781cb", "14295be89f1b32786bcbc93a844a5cff", "437bd786f6a719deb7b4fd2e4f89a4a3", "302ee9d88d3b0d1c5b17e2991d1b9632", "3a79d026b6f1435f0c9fc40dd2c8b095", "5d4294722057bd78ccf8040c95b85e54", "5aa534aab498b057108ff786f30fb1e6", "11ae6d796d4fe1659426af7f828b9534", "f451a9479410cc61aa1bd3a520fa8274", "13166580e00c4b330125e4500d2fddcd", "65c80710720e4b0f5c3aed0b520496ac", "8cc23d49ab62157808d44869395b7076", "b8025d5e8e15f5729991f8bb1ffd02d7", "3ac34daeb1b93a35560a594e0a4fe497", "a07666e99fb3b2cb1518d5ac3875876e", "63c905bf508c29859c5b8b97f3cb701e", "99622daab1ef0a6693c93d1021763197", "0477363a84f99c1df665ca9526d25a34", "1f08119e0445403a6ee9a78c32062ba6", "3586453742e26d832ae89b9dfa2af441", "040a58f2a958a420253d19e95d25f82a", "8bdc2c335a5178d414dbd54a63e7cdc8", "dd88500804eda2fa023ea0348824e87d", "7d08f2262d86e81b31121f77bde657d2", "a1dc6b3b5e3dda82d004bcd78e153a01", "264f5608686bafd28ba9e22bd2afacd0", "24c55e7166c26a07edd8c35f3fca2448", "a6dd64a25f22895e8e3227ebddceb27a", "1b59546a01840fd38cf24f17df6286e7", "cc6c67d10af30e7433974ada8779f4f7", "df94f8be94bd831001baf7757f6a3493", "dfa800f1763272025cd486a45f6268b5", "da439b6e8037e67675e214a26edf5579", "69e9ac71f9eeaca2e031b0486ae95dcd", "ef9ecb9450af563cb8264845d9e159cc", "7d5d628a258473b499e15cef60c39e4d", "ddb6afa89b7870e1724df17181ca170a", "e7a9d0c36c0ee20c822ed96179e2c7d6", "bca829215a8c24cad312174b08846feb", "ec5cf03f76fe6716c977098c161c7bb9", "fc07c93e61f4f41cad237f0863798417", "bacac75b15a4a9b88ae443e71727777f", "f2fe6ffc8307080d8aa22f69697e31c2", "3802d8cc62bca7fc08e93db7a4a91732", "c9b2536e6be09296930ad1729bfce7db", "53093aa20d8e333034762941924b32f2", "6d919ca233f1ebdb6ae10aa8bc81dfe3", "e9e3b4b17e8afce02738902b9313c5f8", "f95ddf3c3ef40ae38f9e2770620878c5", "be1758af5e331c4e209b1f33ff2073f1", "0d0a0dcf68696c914208224e2d20d6ef", "12b9840088bdd430fcbf35f17faef240", "4bc566dda11a0287ed85a521db808a13", "2526328cdcae9a6894aa1154201034f1", "5ab8901286d83207f17e319ebee3be81", "202ac9cff378624bf1aa33a617204494", "7656c883bda79b0aaf6c714b45748b42", "d2dfc7cfebb6a5e53e63b81298e3ec41", "b5d61e318f12366828455d5760ae7184", "26bfe428ce3af295ec10d641fdfd8072", "f5a511b40ce4dd7404f29698b396a213", "8de7da79f35c6ff29a2f8acb26d28335", "b4cb8ea05dfc0cbe53f87d9c3bcd8c29", "952e57c4b014d3455755d2e84e0f9736", "02b34000ec8fd902f44be187a3a72238", "9e622726781b54e2a1c4dfc12ede1133", "f6ac2090ba2d6aed6a9151250945be83", "e20cb688582a7fd6d0e005a750770a7b", "a5a6769601815d7c9e95350bcf93ad1c", "504e2a1de4122778a958fc1731739f14", "ea4a6a9a4d4d4902faa302929ab8209c", "3c8f36c6581741a22a901578b9ef0844", "299446aee698ca42ceeb65ec6ab4f51e", "75eabf2192c288174cce17c81727edba", "a568522d35dc362fe9b04d4dda39e983", "178264ff54e6fd0136a21dc6fdb05352", "8e28649db6ef98b748d9aa036ea85f34", "ecb2409b5323b3804d5e6aa38517f0e3", "8b5c8139bbc98a97b2180eb467a35ba9", "97d7751b8cf3e2b4615c40f1ee23bc3e", "1bae4254efd8b5ba51abc35c251a63ee", "9723205bf6cde3f45be8f33244f9e94e", "8a53c5bffd065ff804e7b832877b752f", "e2cbeebd35bc06f4082742c010669f93", "c09b4edb1323c715d64aedeba5702f8e", "86349106851c226488758ad4e5e7f395", "94ed760f8515ac6c59535ac0059fe963", "2494eab6de76daa4da5518bc0242360c", "351ee63f6e670b5b439d7e6df6d6ce30", "ca2f902f328b09c37c35c3a6834f0867", "63f9434a202fa8f073d699f844c74725", "e73f5894334b525a6b96e9e9ff889709", "868a73f9daf8081c9394121886b4781a", "f9119af5814252a26221fb83f50bde74", "71d0de913da14790fa3edd230ce8f255", "3400ba2e88acec826e5a54bf291ce5ff", "70174b2f9ccfd671925f97df8c5ffec3", "13c9f12db5cfdad47086ce17f8c14ecf", "627e2c8934f7daacca8542edaea0265e", "33eff7e26a9530dd41e3ceff08609fe0", "f155dd90dd69babd29477188f990d5c8", "6c1e848df7d431f96d1b25f38ab4552a", "e0e1b2ec9e766b830a464be02cf2333f", "358e2029b9781a1dc9f7b5ff861b8568", "3264faa9a0adcbba57c94c9dff283f15", "75f70dfeeecdf7dc73fa49a331dc74fc", "272bf63eceba2381f9e7e99e9ec3710b", "8c9ab7a83e0b69252de6d5194e219704", "4256a6f21eaac4613a69d6fa08b2a6c7", "f5662b151ba2edb8ec843196cfae1248", "1bd95848d4d5cdb76e1dae9321f36f21", "a002d820fd92e3f16c725e0aa251551e", "6bd037a768a198adc84b7c7c900b5035", "f546a8bd0bf8957618ac62d96e75f232", "39f8559f566a155423d5d58ef2a9c60d", "323711eb5d9cef6368f243db55603474", "add52e4b3f200c974ec4e42f377ac4b9", "6a19657e06632cc1f67961465088f9d5", "d46fa293381b796b68a9b57239a04481", "24497002665a0adb8a6e5590507967c2", "f1c1e86af7147371d14ea389fa7f6c0d", "da8a74181d0afd9494820afc46e0918f", "da4c1b155c2d593189d3faecd472b2cf", "f8d2638a786bc4b3be81eea655d9ecd1", "2e8fb82f357be73a0823fcf9599edfb7", "1ea9e1c7b76b3267abe5bc82e10e37fb", "69b481b15c9df6494285c7b290d9b04d", "95e10605010f3e19bcdbdc3f3ebea081", "6705dfd616a962002396014a5fe89776", "59464a676f3d38fb6497593f60018004", "7832069c31292a5fb0636118cb0ef736", "f57076c0a4fb223677c88b7c02d78df3", "ed8930159ecaea7fe6f4d9230507266b", "2f5d79d5ea227d6b0e08e71cfc5eff43", "51b1575cac7d2746a81a31695d44c475", "36eb07b42ab06905a2160cb4f45cd613", "5787de85649e8a650ce5d4977be5b544", "7f5ec020c7d90854e6f99f6d7a3a3f1e", "8be5a1f9bf5fe3b3a7df06ecef6d9ce8", "4a75946ccc923e228389ee084d4f215c", "bec9f08b1f48d0c80dcb1d83fa995d3c", "7b910d89581792ab2400c87b13a4374b", "3d6e5255f21e78e4c6a13ae5974af922", "c2d7b0aa542cc7da6add3e91909a5e95", "5e281d3b05bc3c35a6f7467dbda322b8", "3602f11f8a98da4efc230db36605500e", "0ebe5116424b6f6a47dd2a386c1a9c24", "45376830e444217092f6676538f5d653", "38329f0c76d1cd21d125ea342d995bb9", "5ce4f9ee40cbf65b29b17f3a6fcb4303", "8f9902a40e82862dec60281905d53412", "ca433ce16d806947b9d232b646265056", "473db12ae74187d94aab8a928cfd3d70", "e2bb4f9628f0216cae0e348ac1e11406", "0cd20d61b14733afc053f57a9b274fc8", "9871248ba46593827cadb56defcfd9c9", "e18020146e2d442a943d5b4295a7d13a", "b48ac4508f40af1308dad80c6306f8f7", "54b46a6045d2eefc1f609826ebff3432", "144762f92fd0c71baeab01a0318536d2", "87e4e08d73bf1c8f52f5e40d61531ba9", "921c55db8f6c1cf49c3b5f926a6ce2d1", "20f9007f459277acebfd7b0f0d4d2cae", "8faa1ff18720e11115f437e0066e742e", "f1d61c1cc5b56c35721f024b7cc2343e", "7133cd1f859d812e4c9d488029218254", "9e8054a19dfd050da00a3614f9546e23", "c2cbc0b7eabfb5186689fcb467d6b83f", "6818474b793bdee6bb2961b6d7238f7d", "3d6306728a21046283d39a7d7eb939b0", "d710b0283049d506424d33e650dd57b0", "b330c1d2ebd3acd28816e5d9cf0091ef", "b97a4a59264ffe8d9eb15bca01999ac5", "b8c35ced8310e61e0a4415de34b64eda", "e41fb2bf883622e474ba91aca0858b4f", "d83773da8712095a9a106b1912d7183d", "acb8cbafa3551edfb60d91c6828d0dad", "d68ae47c57d005b828dd107ac7c8fd54", "626db5711998cb5cb73e6c357cc60d15", "dc0035b4607ab77552fcc2068affdc8a", "0a1180e40cb7a201ff607dfbb525e070", "60ffa8c90ae0a7846bf919ca827027a6", "961ce4e12eb8954fb1f754b7038db82c", "e29ffb26c4b0df73189f35eca02f89a1", "186fbe636764be175f384fada2f08f80", "e259b116f46677b8cc85477c7e32e2e2", "a2ce86fb306be47afb5dd1db1b185504", "f38eba9cf8b23788c45772dc5da24c3f", "687351a799cd079a442d7fd588e72a7a", "5032ebb3885149dc1329edb7ac79a440", "448c0faf7a2b17156f85a2e37b737eed", "dfc03edd9e550d5763b9f1b144d4a76c", "b1d59e240e2e58aeb3dc07b97b467e9f", "e6a8ed9ffee9fbce5a8e9069facfa45f", "62ea27989f203ae59af8d4a6193966c0", "f4d1497e0c25fa5e7759cee84bab35aa", "5d4f11334c84418d2111c1445e1655c9", "ebed1385b6288fbbd83fd534377b2962", "0c9968a8e99ef6d2f6a96809b3b57a6b", "e766b32495ac63815e008b7ca6ca6531", "9c3b659263c607b91af9fc543824851c", "b4acbf5b202cbb3359969841ce060654", "00d51623fb246573337db425735b0d69", "643aae6b32ea673aa529214801900cbd", "c988f6210903aa11dc2f83025e780a11", "5218f2fa146e9996e1387e94e7ace5e4", "03806ed3b97c8e4853369c40980657ef", "468794d9000bb4838248457e52a8b0dc", "5bcd303a7736a3b195a71879c1919458", "06a613c637b9ee372917c904095bc0d4", "eb0b9d7973ce27b088265b4f1a93ed0f", "a81a8a037a90e4aee9ca65dc369f78f0", "e11283b97de780e3a32256a136632190", "c263fd77461047a21867fc7e1a8058c5", "459d91fced458c804cf9f38ec42362a6", "32338bb16bf1c5c204b33522bdb7d22b", "3d10ba156ee213c4ea1db03840eb7667", "145faaeadf1ef8be12a6c3740c0e8319", "aba3a466c1b858f03fdefe53db8bbc96", "5446618f527152a6ca13f7e812c4c86d", "dd76ed5d92b97e4070f8ddac19f4e88f", "04ab7927c09900d773370118b72b9365", "c1d9870d998dbd17313799d29a68996a", "6ddbeac2b880c7037102d34d7a30f1f5", "8b0b131b94e0de5bff24e3be5d134114", "8fbfeaeff99429c01d42afb932f4f468", "79f4e195f123b22c4b9e72a346a41902", "054fe8740277edb2306722ba95bb019c", "be16753a29ee1bd722137c42c3762f38", "860a77e4cf0d57fdd733a921e5c3b720", "8dd7b7eb573f8e262dcaca5bc5f60c56", "956ed2ca45df985152dc7c0a1c843cf8", "c57523d284d330e1b15ff0b5c325cad4", "d7b1d7137cac1675f813ad58c24daed6", "5cdf97c1ac41185e93fa5a3d13c8cdf0", "be3642588512f316f509f6f437de4667", "6ea362606c89c18cf1691c657eaf0a98", "77a21d06c4e625174e89b89932e3c6b3", "6cd8a77418b5bb8ca1330a00cd73f9a7", "083ec638f4b4b2c8a841d50c6b2f1e46", "0ab6e57d3f146a028f2deee4c53c2a3f", "cdf3810cef6090952780c9fc088c9ee2", "a673c4f58ebcae168376d9e0e0fe3cd6", "8c3c8580ded66bcbc4014994268a4644", "82a1cfcba67e6009a5b89210e8eef754", "f83627e50a8896da2901cbaede14c7f8", "8f318ea6c4047d217273e039469e8523", "b45e1a19ff8b126dae51c69bb0771928", "ca840edcd195ca6cb08ff91b0bc80231", "abd69e6d0e5636dc5f37d9d61d3f7f7f", "da63ca81d752c70856774fdd811d06a9", "2dc431d6e5bd5b1df2ec9c17d50f1421", "bbb2892080f91ad7abcc57588f21020f", "534845f9e3d6b9b1a0efe1858c932563", "879c2a94ea95326ebedfa608e0070935", "4ebf2c51dcc5a389b9df698e8b970019", "730a16662745f69dbf42c4455b6ead04", "335735ddcbe09feea54305bbdfe64e95", "74ce3e2bd491ce07cbeb8975be4b371f", "d584d4576d4accb8777972d561ff7cc6", "9df682b60205837b38756b3784f6887a", "d65b33450af71c36acc2565aeb8f73ea", "3d4703ddc14f196b89d9f297c7fe1b11", "1d3ce90f6b5cffd619990098cde692c7", "3d300de2837814f6ce64c31cb4ef2b67", "d3c91eead4905fb11e5b846e930548ef", "c3e906980d6eeb29b08d8f913831f28b", "f7143bd4e35892430b116676a0108f33", "106296a6233a86d3a03a0246f0ac4637", "f3867923a4c8eeb3240a218fba70b1ba", "c164cf0dadd89aa90861c9d694e9b92b", "9df7456a777729535465d0bf61cd92eb", "dea8e7c43749fe941df4dfaf9550878b", "8588f8e42074ad7d22e8f2ab03ef0b5c", "8413d3e9578a2851773879d52d479c4e", "b6e2583bc70f65d8697cc65be97c0b5d", "e7e5b1c316a9e35ca11da5a199820219", "bf2846112f558baa6dea114cc260cb70", "27aadd4279d34e4e85d6b40cc31f092e", "5870af842a9fd6f664e6f89cc799fa9b", "a527ed4b6b196c5175c7100db52c6c7b", "d9cf97f9b7115842851dcb5e9aa9a7e2", "033453b986123cd474fe610482e884ae", "597e67ce72302339f824a65c071c3ba6", "4b6f851591f44c9d3c5a5d8c2473c4f3", "90c823a99751a4262c943aee39b159fd", "5880e28dcdc80046ffdafe68fc734ff2", "0086796ba167857f84520328f9b9cbfb", "89c3853bddc317370552d8e0a0b075c1", "2086414801848a422262d67e67470d0e", "c7e91347f23ef002c363e2b718826505", "32a407c4b000c81b0921d88d2a699c52", "f7e1873eabfa1e4f8cd525a2331f456b", "6f24492f2b6b5c1bc28efb944fe0b537", "1ccfbf7c4c7ccd48fc526eb7c66a2b0a", "04048087228568c01f75f47cf9173da3", "9e28c0bb8ee3ffc54c05130d5d02846e", "4899eeeab3afad806af4c2496d20e2c3", "5316ac49a5ed516b59a468099655d30e", "7ba477a633ba5c0ac46707c2b5c5e6e0", "a91e8e459c53da142661303be4422794", "cd1936352ceee80d3e181fdec8e64990", "beb0f03c40ca964bda3e942c74014ca7", "cd5cb3a2d514c8956391d6f215467e05", "fcd2ee50ad3b6ff38f9f9a326223f9dd", "2eafe3dcc21ca68ad5fb8a349a33454e", "366ba465f9907e4a5078363ad2971d7a", "10fa320f2f27878efec414f13e8a4a08", "ef27f44e160861dc591e2cd3b2eb5897", "ee74578359902f468fa4f09783aeeeff", "1486f52cea17db47adb080b2ea964ef3", "9caeb5018de7b2108df726cbc59e0e3a", "7a34881f649c468eb3eeb0a49a1b0828", "28d1a080db5041d9f6aab13c5f33b2bc", "b29bd7cf1534260df058d988b0ffa612", "2506580fa1f7f48dc9346be6a40e37b8", "f5f9c9228275e4422c93cc46767be526", "7fb3e4bb4492c2f4873f1e60bbc69f8f", "755e9abf8be87c8e9bb9ce337806b350", "d7ace9d3f22fe36cd7b725e301665496", "564c81e1013920b9ea9b937465754208", "6aff83363cd9f621f607787d8919061e", "834e638b147c587be3589410f43338ad", "4f6caaebc836e83947b1455a7ecb675a", "f1f6539a182b81e221a3d0a300e28d8e", "cab596f772abe0f79216ab90b9b766c7", "72589a6aa5032131388f5664bcee37f3", "de922206cb5b33f5d7660eec057786b4", "82373d00782a4874d3bf138b7e083108", "3a540485d4471f460e3ccc8d72a80db7", "67a020aa42b7133c47be2706f949cc5b", "b3716abcfeaf027f2baa4e0512376e8e", "de2945de1ceb3dd117c2dbf3b29fad23", "b7b624c22339ad4b0696019b783f752e", "cc9c5271b2958d50432af4bcb39bb42a", "73f1f817234514ffaf5c7d46f881bd71", "e087443c0b4fd69549dc4d9c2f98170b", "f1fd9ca0cd51aa35dce955c8b3182135", "16a743f2f8464103f10abb0dd3edcc0d", "3051594771ec3ea5cd45bcc548c2c1c9", "320f0f91cfccb645291351091aa18119", "548cf1aabcbb0c28feef7383279ebd6e", "c9c6829ff3842cf69af5d7ca69aa683c", "61a467c62da11c9e7498f8394df17cdd", "64be01351a624fbc69f05e83dac52968", "cbd4adf575900c003cd6e7763a3cd59d", "86c39c32ace845e55b58e828ba0998aa", "b1431c5645fc7827bc5fdbe074f9873d", "9a80ca1025484938fb57bb79e0f4df07", "247c179bdb167367efeb8e87688b05a7"]);
+/* ================= util ================= */
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const clean=s=>(s||"").trim().replace(/\s+/g," ");
+const clone=o=>JSON.parse(JSON.stringify(o));
+const debounce=(f,ms)=>{let t;return(...a)=>{clearTimeout(t);t=setTimeout(()=>f(...a),ms);};};
+const fmtM=cm=>{const m=cm/100;return (Number.isInteger(m)?m:m.toFixed(1).replace(".",","))+" m";};
+const fmtN=n=>String(n).replace(".",",");
+function joinIt(a){a=a.filter(Boolean);if(a.length<2)return a[0]||"";return a.slice(0,-1).join(", ")+" e "+a[a.length-1];}
+function monthsTxt(set){ // {3,4,5} -> "mar–mag", {11,12,1} -> "nov–gen"
+  const m=[...set]; if(!m.length) return ""; const has=k=>set.has(((k-1+12)%12)+1);
+  const starts=m.filter(k=>!has(k-1)).sort((a,b)=>a-b); const out=[];
+  (starts.length?starts:[m[0]]).forEach(s=>{let e=s,i=0;while(has(e+1)&&i<11){e=e%12+1;i++;} out.push(s===e?MESI3[s-1].toLowerCase():MESI3[s-1].toLowerCase()+"–"+MESI3[e-1].toLowerCase());});
+  return out.join(", ");
+}
+
+const V=Object.fromEntries(VEG.map(v=>[v.id,v]));
+VEG.forEach(v=>{v.ok.forEach(o=>{if(V[o]&&!V[o].ok.includes(v.id))V[o].ok.push(v.id);});v.no.forEach(o=>{if(V[o]&&!V[o].no.includes(v.id))V[o].no.push(v.id);});});
+const rel=(a,b)=>V[a].no.includes(b)?-1:(V[a].ok.includes(b)?1:0);
+const CAT=[["Ortaggi da frutto",["pomodoro","zucchina","peperone","melanzana","peperoncino","cetriolo","melone","anguria","zucca"]],
+  ["Insalate e foglie",["lattuga","rucola","bietola","spinaci","radicchio"]],["Cavoli",["cavolfiore","broccolo","cavolonero"]],
+  ["Radici, bulbi e tuberi",["carota","ravanello","cipolla","aglio","patata","finocchio"]],["Legumi",["fagiolino","fave","piselli"]],["Aromatiche e fragole",["basilico","prezzemolo","fragola"]]];
+const CLASSICI={E:["pomodoro","zucchina","peperone","melanzana","lattuga","fagiolino","basilico","cipolla"],I:["cavolfiore","broccolo","cavolonero","finocchio","lattuga","spinaci","aglio","fave"]};
+const STAG={E:"Primavera–estate 2027",I:"Autunno–inverno 2027/28"};
+const BALC={piccolo:{n:"Piccolo",d:"fino a 6 vasi",max:6,i:"🪴"},medio:{n:"Medio",d:"fino a 12 vasi",max:12,i:"🪴🪴"},grande:{n:"Grande o terrazzo",d:"fino a 20 vasi",max:20,i:"🪴🪴🪴"}};
+const ZICON={N:"🌦️",C:"🌤️",S:"☀️",M:"⛰️"};
+const STEPS=["Zona","Spazio","Ortaggi","Piano"];
+const PL={pomodoro:"pomodori",zucchina:"zucchine",peperone:"peperoni",melanzana:"melanzane",peperoncino:"peperoncini",cetriolo:"cetrioli",fagiolino:"piante di fagiolino",basilico:"piante di basilico",
+  melone:"meloni",anguria:"angurie",zucca:"zucche",patata:"patate",lattuga:"cespi di lattuga",rucola:"piantine di rucola",spinaci:"piantine di spinaci",bietola:"piante di bietola",prezzemolo:"piante di prezzemolo",
+  carota:"carote",ravanello:"ravanelli",cipolla:"cipolle",aglio:"spicchi d'aglio",fragola:"piante di fragola",cavolfiore:"cavolfiori",broccolo:"broccoli",cavolonero:"piante di cavolo nero",
+  finocchio:"finocchi",radicchio:"radicchi",fave:"piante di fave",piselli:"piante di piselli"};
+const qty=(id,n)=>n===1?`1 ${({aglio:"spicchio d'aglio",fave:"pianta di fave",piselli:"pianta di piselli",fagiolino:"pianta di fagiolino",rucola:"piantina di rucola",spinaci:"piantina di spinaci"})[id]||V[id].n.toLowerCase()}`:`${n} ${PL[id]}`;
+
+/* emoji: on old phones some are missing and show as empty boxes, so they are hidden there */
+const emojiOK=(()=>{let x=null;const memo={};return e=>{
+  if(e in memo) return memo[e];
+  try{ if(!x){const c=document.createElement("canvas");c.width=c.height=36;x=c.getContext("2d",{willReadFrequently:true});}
+    x.clearRect(0,0,36,36); x.font="26px sans-serif"; x.textBaseline="top"; x.fillText(e,2,2);
+    const d=x.getImageData(0,0,36,36).data; let ok=false;
+    for(let i=0;i<d.length;i+=4){if(d[i+3]>60&&(Math.abs(d[i]-d[i+1])>28||Math.abs(d[i+1]-d[i+2])>28)){ok=true;break;}}
+    return memo[e]=ok; }catch(err){return memo[e]=false;} };})();
+const em=v=>emojiOK(v.e)?`<span class="em">${v.e}</span>`:"";
+
+/* ================= anonymous visit counter (GoatCounter) =================
+   No cookies, no personal data, nothing about the garden. Only on the published site. */
+const GC_URL="https://ortopronto.goatcounter.com/count";
+const GC_EVENTS={"iniziato":"Ha scelto la zona (iniziato il piano)","passo3":"Arrivato alla scelta degli ortaggi","passo4":"Arrivato al passo Piano","anteprima":"Ha aperto l'anteprima","pagamento":"Ha aperto la finestra di pagamento","click-whatsapp":"Ha premuto Paga tramite WhatsApp","click-paypal":"Ha premuto Paga con PayPal","codice-attivato":"Ha attivato un codice","download":"Ha scaricato il piano","segnalazione":"Ha segnalato un problema","balcone":"Ha scelto il balcone","da-facebook-app":"Arrivato dall'app Facebook/Instagram"};
+let gcQueue=[];
+const onPublicSite=()=>/github\.io$/.test(location.hostname);
+function count(k){
+  try{
+    if(!onPublicSite()) return;
+    const f="opc_"+k; if(sessionStorage.getItem(f)) return; sessionStorage.setItem(f,"1");
+    const send=()=>window.goatcounter.count({path:k,title:GC_EVENTS[k]||k,event:true});
+    if(window.goatcounter&&window.goatcounter.count) send(); else gcQueue.push(send);
+  }catch(e){}
+}
+function countVisit(){
+  if(!onPublicSite()) return;
+  const s=document.createElement("script");
+  s.async=true; s.src="https://gc.zgo.at/count.js"; s.dataset.goatcounter=GC_URL;
+  s.onload=()=>{gcQueue.forEach(f=>{try{f();}catch(e){}}); gcQueue=[];};
+  document.head.appendChild(s);
+  const src=new URLSearchParams(location.search).get("da"); if(src&&/^[a-z0-9-]{2,30}$/i.test(src)) count("da-"+src.toLowerCase());
+  if(/FBAN|FBAV|FB_IAB|Instagram/i.test(navigator.userAgent)) count("da-facebook-app");
+}
+
+/* ================= state ================= */
+const DEF={touched:false,zona:"",tipo:"terra",lung:600,larg:300,balc:"medio",persone:2,stag:"E",selE:CLASSICI.E.slice(),selI:CLASSICI.I.slice(),nome:"",step:1};
+let S;
+try{S=Object.assign(clone(DEF),JSON.parse(localStorage.getItem("op_data")||"{}"));}catch(e){S=clone(DEF);}
+const save=debounce(()=>{try{localStorage.setItem("op_data",JSON.stringify(S));}catch(e){}},300);
+const SAMPLE=Object.assign(clone(DEF),{zona:"C",nome:""});
+
+/* ================= calendar per zone ================= */
+function shiftWin(w,z){
+  const [a,b,t]=w; let da=0,db=0;
+  if(t==="P"){ if(z==="N")da=(b-a+12)%12>0?1:0; else if(z==="S")da=-1; else if(z==="M"){da=1;db=1;} }
+  else if(t==="A"){ if(z==="N"||z==="M")db=-1; else if(z==="S")db=1; }
+  else if(t==="X"){ if(z==="N"||z==="M")return []; if(z==="S")db=1; }
+  else if(t==="H"){ if(z==="S"){da=-1;db=1;} else if(z==="M"){da=1;db=-1;} }
+  const len=(b-a+12)%12; const L=Math.max(0,Math.min(11,len-da+db));
+  const st=((a-1+da)%12+12)%12, out=[]; for(let i=0;i<=L;i++) out.push((st+i)%12+1); return out;
+}
+const KINDS=["sem","dir","tra","rac"];
+function cal(v,z){const r={};KINDS.forEach(k=>{const s=new Set();(v[k]||[]).forEach(w=>shiftWin(w,z).forEach(m=>s.add(m)));r[k]=s;});return r;}
+function whenTxt(v,z){ // short "when to put it in the ground" text
+  const c=cal(v,z), p=[];
+  if(c.sem.size) p.push("semenzaio "+monthsTxt(c.sem));
+  if(c.tra.size) p.push("trapianto "+monthsTxt(c.tra));
+  if(c.dir.size) p.push((v.id==="aglio"||v.id==="patata"?"pianta ":"semina ")+monthsTxt(c.dir));
+  return p.join(" · ");
+}
+
+/* ================= planning ================= */
+function orderVeg(ids){
+  const out=[];
+  [3,2,1,0].forEach(h=>{
+    const rest=ids.filter(id=>V[id].h===h);
+    while(rest.length){
+      const last=out[out.length-1]; let bi=0,bs=-1e9;
+      rest.forEach((id,i)=>{let s=last?rel(last,id)*10-Math.abs(V[id].ri-V[last].ri)/100:0; s-=i*.001; if(s>bs){bs=s;bi=i;}});
+      out.push(rest.splice(bi,1)[0]);
+    }
+  });
+  return out;
+}
+function pack(order,cnt,W){
+  const rows=[]; let row=null;
+  for(const id of order){ const v=V[id]; let left=cnt[id];
+    while(left>0){
+      if(!row||(row.used>0&&(v.ri>row.ri*1.6||v.ri<row.ri/1.6))||W-row.used<Math.min(v.sp,W)){row={ri:v.ri,used:0,segs:[]};rows.push(row);}
+      const cap=row.used===0?Math.max(1,Math.floor(W/v.sp)):Math.floor((W-row.used)/v.sp);
+      if(cap<1){row=null;continue;}
+      const n=Math.min(cap,left), len=Math.min(n*v.sp,W-row.used);
+      row.segs.push({id,n,x:row.used,len}); row.used+=len; row.ri=Math.max(row.ri,v.ri); left-=n;
+    }
+  }
+  return rows;
+}
+const depthOf=rows=>rows.reduce((s,r)=>s+r.ri,0);
+function layoutScore(rows){ // neighbours on the same row and in the next row: friends +, enemies very -
+  let s=0; const hh=id=>V[id].h||-1; // sprawling plants belong at the south end
+  const seq=[]; rows.forEach(r=>r.segs.forEach(g=>{if(seq[seq.length-1]!==g.id) seq.push(g.id);}));
+  for(let i=0;i<seq.length-1;i++) if(hh(seq[i])<hh(seq[i+1])) s-=3; // a taller plant south of a shorter one
+  rows.forEach((r,i)=>{
+    const a=r.segs.map(x=>x.id), b=[...new Set((rows[i+1]||{segs:[]}).segs.map(x=>x.id))];
+    for(let j=0;j<a.length-1;j++) if(a[j]!==a[j+1]){const q=rel(a[j],a[j+1]);s+=q<0?-10:q;}
+    [...new Set(a)].forEach(p=>b.forEach(q=>{if(p!==q){const k=rel(p,q);s+=k<0?-10:k*.5;}}));
+  });
+  return s-depthOf(rows)*.004;
+}
+function bestOrder(ids,cnt,W,L){
+  let ord=orderVeg(ids), rows=pack(ord,cnt,W), best=layoutScore(rows); const lim=Math.max(L,depthOf(rows));
+  for(let it=0,imp=true;imp&&it<40;it++){ imp=false;
+    for(let i=0;i<ord.length;i++) for(let j=i+1;j<ord.length;j++){
+      const o=ord.slice(); [o[i],o[j]]=[o[j],o[i]]; const r=pack(o,cnt,W); if(depthOf(r)>lim) continue;
+      const sc=layoutScore(r); if(sc>best+1e-6){best=sc;ord=o;imp=true;}
+    }
+  }
+  return ord;
+}
+function planTerra(ids,W,L,p){
+  const cnt=(list,f)=>Object.fromEntries(list.map(id=>[id,Math.max(1,Math.round(V[id].pp*p*f))]));
+  const fits=(list,f)=>depthOf(pack(orderVeg(list),cnt(list,f),W))<=L;
+  let use=ids.slice(); const dropped=[];
+  while(use.length>1&&!fits(use,0)) dropped.unshift(use.pop());
+  let lo=0,hi=2.5;
+  if(fits(use,hi)) lo=hi; else for(let i=0;i<22;i++){const m=(lo+hi)/2; if(fits(use,m)) lo=m; else hi=m;}
+  const counts=cnt(use,lo), order=bestOrder(use,counts,W,L), rows=pack(order,counts,W), D=depthOf(rows);
+  return {mode:"terra",W,L,rows,counts,order,dropped,free:Math.max(0,L-D),over:D>L};
+}
+function planBalc(ids,size,p){
+  const max=BALC[size].max, notOk=ids.filter(id=>!V[id].v);
+  let use=ids.filter(id=>V[id].v);
+  const host=["pomodoro","peperone","melanzana"].filter(h=>use.includes(h));
+  const basilIn=use.includes("basilico")&&host.length>0; if(basilIn) use=use.filter(id=>id!=="basilico");
+  const c=Object.fromEntries(use.map(id=>[id,Math.max(1,Math.ceil(V[id].pp*p*.5/V[id].v.n))]));
+  const tot=()=>Object.values(c).reduce((a,b)=>a+b,0);
+  while(tot()>max){let best=null;for(const id of use) if(c[id]>1&&(!best||c[id]>c[best])) best=id; if(!best) break; c[best]--;}
+  const dropped=[]; while(tot()>max&&use.length>1){const id=use.pop();dropped.unshift(id);delete c[id];}
+  const order=orderVeg(use), pots=[];
+  order.forEach(id=>{for(let i=0;i<c[id];i++) pots.push({id,n:V[id].v.n,comp:null});});
+  if(basilIn) pots.forEach(pt=>{if(host.includes(pt.id)) pt.comp={id:"basilico",n:pt.id==="pomodoro"?2:1};});
+  const counts={}; pots.forEach(pt=>{counts[pt.id]=(counts[pt.id]||0)+pt.n; if(pt.comp) counts.basilico=(counts.basilico||0)+pt.comp.n;});
+  return {mode:"balcone",pots,counts,order:basilIn?[...order,"basilico"]:order,dropped,notOk,basilIn,free:max-pots.length,max};
+}
+function ctx(){
+  const st=S.touched?S:SAMPLE, z=st.zona||"C";
+  const seasons=st.stag==="EI"?["E","I"]:[st.stag];
+  const plans=seasons.map(k=>{const sel=(k==="E"?st.selE:st.selI).filter(id=>V[id]);
+    if(!sel.length) return {k,plan:null};
+    return {k,plan:st.tipo==="balcone"?planBalc(sel,st.balc,st.persone):planTerra(sel,st.lung,st.larg,st.persone)};});
+  const all=[]; plans.forEach(x=>x.plan&&x.plan.order.forEach(id=>{if(!all.includes(id))all.push(id);}));
+  return {st,z,plans,all,sample:!S.touched};
+}
+
+/* ================= drawings (canvas) ================= */
+const FONT=(w,s)=>`${w} ${Math.round(s)}px Nunito, "Segoe UI", Arial, sans-serif`;
+function rr(x,X,Y,w,h,r){r=Math.max(0,Math.min(r,w/2,h/2));x.beginPath();x.moveTo(X+r,Y);x.arcTo(X+w,Y,X+w,Y+h,r);x.arcTo(X+w,Y+h,X,Y+h,r);x.arcTo(X,Y+h,X,Y,r);x.arcTo(X,Y,X+w,Y,r);x.closePath();}
+function dot(x,cx,cy,r,v,label){
+  x.beginPath();x.arc(cx,cy,r,0,Math.PI*2);x.fillStyle=v.c;x.fill();x.lineWidth=Math.max(1.5,r*.1);x.strokeStyle="#fff";x.stroke();
+  if(label&&r>=13){x.fillStyle="#fff";x.font=FONT(900,Math.min(r*.82,30));x.textAlign="center";x.textBaseline="middle";x.fillText(v.k,cx,cy+1);}
+}
+function band(x,X,Y,w,h,v,txt){
+  rr(x,X,Y,w,h,h/2);x.fillStyle=v.c;x.fill();
+  x.save();x.clip();x.fillStyle="rgba(255,255,255,.28)";for(let i=X+6;i<X+w;i+=11){x.beginPath();x.arc(i,Y+h/2,Math.min(2.6,h*.12),0,Math.PI*2);x.fill();}x.restore();
+  x.font=FONT(900,Math.min(h*.62,20));x.textAlign="center";x.textBaseline="middle";
+  const t=x.measureText(txt).width+16<w?txt:(x.measureText(v.k).width+8<w?v.k:"");
+  if(t){x.lineWidth=4;x.strokeStyle=v.c;x.strokeText(t,X+w/2,Y+h/2+1);x.fillStyle="#fff";x.fillText(t,X+w/2,Y+h/2+1);}
+}
+function drawTerra(P){
+  const CW=1200, ml=64, mr=26, mt=66, mb=88;
+  const W=P.W, D=depthOf(P.rows), Lt=Math.max(P.L,D);
+  let s=(CW-ml-mr)/W; if(Lt*s>1150) s=1150/Lt;
+  const gw=W*s, gh=Lt*s, x0=ml+((CW-ml-mr)-gw)/2, y0=mt;
+  // legend (colour → name) under the drawing
+  const ids=[]; P.rows.forEach(r=>r.segs.forEach(g=>{if(!ids.includes(g.id))ids.push(g.id);}));
+  const mx=document.createElement("canvas").getContext("2d"); mx.font=FONT(800,19);
+  const leg=[]; let lx=0,ln=0; ids.forEach(id=>{const w=30+mx.measureText(V[id].n).width+26; if(lx+w>CW-80&&lx>0){lx=0;ln++;} leg.push({id,x:lx,ln}); lx+=w;});
+  const legH=(ln+1)*34+12;
+  const cv=document.createElement("canvas"); cv.width=CW; cv.height=Math.round(mt+gh+mb+legH); const x=cv.getContext("2d");
+  x.fillStyle="#fff";x.fillRect(0,0,cv.width,cv.height);
+  leg.forEach(it=>{const X=40+it.x, Y=mt+gh+mb+it.ln*34+14, v=V[it.id];
+    x.beginPath();x.arc(X+11,Y,11,0,Math.PI*2);x.fillStyle=v.c;x.fill();
+    x.fillStyle="#fff";x.font=FONT(900,10.5);x.textAlign="center";x.textBaseline="middle";x.fillText(v.k,X+11,Y+.5);
+    x.fillStyle="#1f2a1c";x.font=FONT(800,19);x.textAlign="left";x.fillText(v.n,X+28,Y+1);});
+  // north
+  x.fillStyle="#24502c";x.beginPath();x.moveTo(x0+14,y0-20);x.lineTo(x0+26,y0-44);x.lineTo(x0+38,y0-20);x.closePath();x.fill();
+  x.font=FONT(900,22);x.textAlign="left";x.textBaseline="middle";x.fillText("NORD",x0+46,y0-33);const nw=x.measureText("NORD").width;
+  x.font=FONT(700,18);x.fillStyle="#6b7363";x.fillText("(se puoi, metti questo lato verso nord: le piante alte non fanno ombra alle altre)",x0+46+nw+12,y0-32);
+  // soil
+  rr(x,x0,y0,gw,P.L*s,14);x.fillStyle="#ead8b5";x.fill();x.lineWidth=4;x.strokeStyle="#a57c4f";x.stroke();
+  if(D>P.L){rr(x,x0,y0+P.L*s,gw,(D-P.L)*s,10);x.fillStyle="rgba(198,59,46,.12)";x.fill();x.setLineDash([10,8]);x.strokeStyle="#c63b2e";x.lineWidth=3;x.stroke();x.setLineDash([]);}
+  let y=y0;
+  P.rows.forEach((r,i)=>{
+    const rh=r.ri*s, yc=y+rh/2, fh=Math.max(6,Math.min(rh*.62,40));
+    rr(x,x0+5,yc-fh/2,gw-10,fh,fh/2);x.fillStyle="rgba(138,90,43,.16)";x.fill();
+    x.beginPath();x.arc(x0-30,yc,17,0,Math.PI*2);x.fillStyle="#24502c";x.fill();
+    x.fillStyle="#fff";x.font=FONT(900,i+1>9?16:19);x.textAlign="center";x.textBaseline="middle";x.fillText(String(i+1),x0-30,yc+1);
+    r.segs.forEach(sg=>{
+      const v=V[sg.id], sx=x0+sg.x*s;
+      if(v.sp>=20&&v.sp*s>=9){
+        const rad=Math.max(4.5,Math.min(Math.min(v.sp,r.ri)*s*.42,58,rh*.46));
+        for(let k=0;k<sg.n;k++){const cx=Math.min(sx+v.sp*(k+.5)*s,x0+gw-rad-2);dot(x,cx,yc,rad,v,true);}
+      } else {
+        const bh=Math.max(9,Math.min(rh*.5,34));
+        band(x,sx+3,yc-bh/2,Math.max(6,sg.len*s-6),bh,v,`${v.n} · ${sg.n}`);
+      }
+    });
+    if(i<P.rows.length-1){x.strokeStyle="rgba(165,124,79,.35)";x.lineWidth=1.5;x.setLineDash([6,7]);x.beginPath();x.moveTo(x0+8,y+rh);x.lineTo(x0+gw-8,y+rh);x.stroke();x.setLineDash([]);}
+    y+=rh;
+  });
+  if(P.free>5){
+    const fy=y, fh=P.free*s;
+    x.save();rr(x,x0+6,fy+4,gw-12,fh-10,10);x.clip();x.strokeStyle="rgba(63,143,58,.25)";x.lineWidth=2;
+    for(let i=-fh;i<gw;i+=16){x.beginPath();x.moveTo(x0+i,fy+fh);x.lineTo(x0+i+fh,fy);x.stroke();}x.restore();
+    if(fh>26){x.fillStyle="#24502c";x.font=FONT(900,Math.min(22,fh*.5));x.textAlign="center";x.textBaseline="middle";
+      x.fillText(`Spazio libero · ${fmtN(Math.round(P.free*P.W/1000)/10)} m²`,x0+gw/2,fy+fh/2);}
+  }
+  // ruler
+  const ry=y0+gh+26; x.strokeStyle="#4a5245";x.lineWidth=2;x.beginPath();x.moveTo(x0,ry);x.lineTo(x0+gw,ry);x.stroke();
+  const stepM=W>2000?5:W>1000?2:W>400?1:.5;
+  x.font=FONT(800,16);x.fillStyle="#4a5245";x.textAlign="center";x.textBaseline="top";
+  for(let m=0;m<=W/100+1e-6;m+=stepM){const tx=x0+m*100*s;x.beginPath();x.moveTo(tx,ry-7);x.lineTo(tx,ry+7);x.stroke();x.fillText(fmtN(m)+" m",tx,ry+11);}
+  x.font=FONT(900,20);x.fillStyle="#24502c";x.textAlign="center";x.fillText(`Lato lungo ${fmtM(W)} · lato corto ${fmtM(P.L)}`,x0+gw/2,ry+40);
+  return cv;
+}
+function drawBalc(P){
+  const cols=4, cw=300, ch=262, n=P.pots.length, rows=Math.max(1,Math.ceil(n/cols));
+  const cv=document.createElement("canvas"); cv.width=1200; cv.height=rows*ch+24; const x=cv.getContext("2d");
+  x.fillStyle="#fff";x.fillRect(0,0,cv.width,cv.height);
+  P.pots.forEach((pt,i)=>{
+    const v=V[pt.id], vv=v.v, cx=(i%cols)*cw+cw/2, cy=Math.floor(i/cols)*ch+100;
+    let pw,ph,round=false;
+    if(vv.t==="fioriera"){pw=250;ph=86;} else if(vv.t==="sacco"){pw=ph=150;} else {pw=ph=Math.round(80+(vv.d-20)*3.6);round=true;}
+    x.save();x.shadowColor="rgba(0,0,0,.18)";x.shadowBlur=10;x.shadowOffsetY=4;
+    if(round){x.beginPath();x.arc(cx,cy,pw/2,0,Math.PI*2);} else rr(x,cx-pw/2,cy-ph/2,pw,ph,vv.t==="sacco"?26:16);
+    x.fillStyle=vv.t==="sacco"?"#7a6a55":"#c8693f";x.fill();x.restore();
+    const ins=vv.t==="sacco"?12:9;
+    if(round){x.beginPath();x.arc(cx,cy,pw/2-ins,0,Math.PI*2);} else rr(x,cx-pw/2+ins,cy-ph/2+ins,pw-2*ins,ph-2*ins,vv.t==="sacco"?18:10);
+    x.fillStyle="#6b4a2b";x.fill();
+    const iw=pw-2*ins-8, ih=ph-2*ins-8;
+    if(pt.n>8){band(x,cx-iw/2,cy-12,iw,24,v,`${v.n} · ${pt.n}`);}
+    else{
+      const k=pt.n+(pt.comp?pt.comp.n:0), list=[]; for(let j=0;j<pt.n;j++) list.push(v); if(pt.comp) for(let j=0;j<pt.comp.n;j++) list.push(V[pt.comp.id]);
+      if(round||vv.t==="sacco"){
+        const D=Math.min(iw,ih);
+        if(pt.comp){ const comps=list.slice(pt.n), m=comps.length;
+          dot(x,cx,cy-D*.17,D*.25,list[0],true);
+          comps.forEach((c2,j)=>dot(x,cx+(m===1?0:(j-(m-1)/2)*D*.38),cy+D*.25,D*.16,c2,true));
+        } else if(k===1) dot(x,cx,cy,D*.34,list[0],true);
+        else { const R=D*.27, r0=D*(k<=3?.2:.16);
+          list.forEach((vv2,j)=>{const a=-Math.PI/2+j*2*Math.PI/k; dot(x,cx+R*Math.cos(a),cy+R*Math.sin(a),r0,vv2,true);}); }
+      } else {
+        const step=iw/k; list.forEach((vv2,j)=>dot(x,cx-iw/2+step*(j+.5),cy,Math.min(step*.42,ih*.42,30),vv2,true));
+      }
+    }
+    x.textAlign="center";x.textBaseline="top";x.fillStyle="#1f2a1c";x.font=FONT(900,21);
+    x.fillText(`${i+1} · ${v.n}${pt.comp?" + basilico":""}`,cx,Math.floor(i/cols)*ch+196);
+    x.fillStyle="#6b7363";x.font=FONT(700,17);
+    const tn=vv.t==="fioriera"?`fioriera ${vv.d} cm`:vv.t==="sacco"?"sacco da coltivazione":`vaso Ø ${vv.d} cm`;
+    x.fillText(`${tn} · ${vv.l} litri`,cx,Math.floor(i/cols)*ch+224);
+  });
+  return cv;
+}
+
+/* ================= pdf (pdfmake) ================= */
+const G="#24502c", LEAF="#3f8f3a", MUTED="#6b7363";
+const WM={text:"ANTEPRIMA",color:"#6f7b6a",opacity:.2,bold:true,fontSize:92};
+function wmRows(){const r=[];for(let i=0;i<11;i++) r.push({text:"ANTEPRIMA  ·  ORTO PRONTO  ·  ANTEPRIMA  ·  ORTO PRONTO  ·  ANTEPRIMA",fontSize:13,bold:true,color:"#8b977f",opacity:.2,absolutePosition:{x:(i%2?-60:-10),y:30+i*76}});return r;}
+const H2=(t,pb)=>({text:t,fontSize:17,bold:true,color:G,margin:[0,0,0,6],pageBreak:pb?"before":undefined});
+const CK={sem:{l:"S",c:"#d9c8f0",t:"Semina in semenzaio (vasetti al riparo)"},dir:{l:"D",c:"#f0dcb4",t:"Semina o pianta direttamente nell'orto"},tra:{l:"T",c:"#bfe3b0",t:"Trapianto delle piantine nell'orto"},rac:{l:"R",c:"#ffc98a",t:"Raccolta"}};
+function summaryLine(P){
+  return P.order.map(id=>qty(id,P.counts[id])).join(", ");
+}
+function notes(P,z){
+  const out=[];
+  if(P.dropped.length) out.push(`Lo spazio non basta per tutto: abbiamo lasciato fuori ${joinIt(P.dropped.map(id=>V[id].n.toLowerCase()))}. Puoi toglierne altri o aumentare le misure.`);
+  if(P.mode==="terra"&&P.over) out.push("Anche con una sola pianta lo spazio è poco: la parte tratteggiata in rosso esce dall'orto.");
+  if(P.mode==="balcone"&&P.notOk.length) out.push(`${joinIt(P.notOk.map(id=>V[id].n))}: ${P.notOk.length>1?"sono troppo grandi":"è troppo grande"} per il vaso, non ${P.notOk.length>1?"li":"lo"} abbiamo messo.`);
+  if(P.mode==="balcone"&&P.basilIn) out.push("Il basilico va nello stesso vaso di pomodori e peperoni: si aiutano a vicenda e risparmi spazio.");
+  if(P.mode==="balcone"&&P.free>0) out.push(`Ti restano ${P.free} vasi liberi: perfetti per altre insalate o aromatiche.`);
+  if(P.mode==="terra"&&P.free>50) out.push(`Ti avanzano circa ${fmtN(Math.round(P.free*P.W/1000)/10)} m²: puoi seminare insalate e fagiolini ogni 3–4 settimane, o aggiungere fiori come tagete e calendula, che tengono lontani molti insetti.`);
+  if(P.mode==="terra"){const bad=[];P.rows.forEach((r,i)=>{const a=r.segs.map(s=>s.id),b=(P.rows[i+1]||{segs:[]}).segs.map(s=>s.id);
+      [...a.flatMap((p,j)=>a.slice(j+1).map(q=>[p,q])),...a.flatMap(p=>b.map(q=>[p,q]))].forEach(([p,q])=>{if(p!==q&&rel(p,q)<0){const k=[p,q].sort().join();if(!bad.includes(k))bad.push(k);}});});
+    bad.forEach(k=>{const [p,q]=k.split(",");out.push(`${V[p].n} e ${V[q].n.toLowerCase()} non amano stare vicini: se puoi, lascia tra loro un po' più di spazio o una fila di lattuga.`);});}
+  return out;
+}
+function planBlocks(P,k,z,first,img){
+  const c=[H2(STAG[k],!first)];
+  const nrows=P.mode==="terra"?P.rows.reduce((a,r)=>a+r.segs.length,0):P.pots.length, nn0=notes(P,z).length;
+  const imgMax=Math.max(250,Math.min(560,(first?560:720)-22-nrows*21-nn0*24));
+  c.push({image:img,fit:[P.mode==="terra"?523:500,imgMax],alignment:"center",margin:[0,2,0,8]});
+  const hdr=t=>({text:t,bold:true,color:"#fff",fillColor:G,fontSize:9});
+  const body=[];
+  if(P.mode==="terra"){
+    body.push([hdr("Fila"),hdr("Cosa"),hdr("Piante"),hdr("Distanza tra le piante"),hdr("Quando metterle")]);
+    P.rows.forEach((r,i)=>r.segs.forEach((sg,j)=>{const v=V[sg.id];
+      body.push([{text:j?"":String(i+1),bold:true,color:G,alignment:"center"},{text:v.n,bold:true},{text:String(sg.n),alignment:"center"},`${v.sp} cm (fila larga ${r.ri} cm)`,{text:whenTxt(v,z),fontSize:8.6}]);}));
+  } else {
+    body.push([hdr("Vaso"),hdr("Cosa"),hdr("Contenitore"),hdr("Piante"),hdr("Quando metterle")]);
+    P.pots.forEach((pt,i)=>{const v=V[pt.id],vv=v.v; const tn=vv.t==="fioriera"?`Fioriera ${vv.d} cm, ${vv.l} L`:vv.t==="sacco"?`Sacco ${vv.l} L`:`Vaso Ø ${vv.d} cm, ${vv.l} L`;
+      body.push([{text:String(i+1),bold:true,color:G,alignment:"center"},{text:v.n+(pt.comp?" + basilico":""),bold:true},tn,{text:pt.n+(pt.comp?" + "+pt.comp.n:""),alignment:"center"},{text:whenTxt(v,z),fontSize:8.6}]);});
+  }
+  c.push({table:{headerRows:1,widths:P.mode==="terra"?[26,82,38,110,"*"]:[30,100,110,40,"*"],body},
+    layout:{hLineColor:()=>"#e3dccb",vLineColor:()=>"#e3dccb",fillColor:(r)=>r>0&&r%2===0?"#faf6ee":null,paddingTop:()=>4,paddingBottom:()=>4},fontSize:9.2});
+  const nn=notes(P,z); if(nn.length) c.push({ul:nn,fontSize:9,color:"#5c4510",margin:[0,8,0,0],lineHeight:1.2});
+  return c;
+}
+function calendarTable(ids,z){
+  const head=[{text:"Ortaggio",bold:true,color:"#fff",fillColor:G,fontSize:8.5}].concat(MESI3.map(m=>({text:m,bold:true,color:"#fff",fillColor:G,alignment:"center",fontSize:8.5})));
+  const body=[head];
+  ids.forEach(id=>{const v=V[id],c=cal(v,z);
+    const row=[{text:v.n,bold:true,fontSize:8.8}];
+    for(let m=1;m<=12;m++){const ks=KINDS.filter(k=>c[k].has(m));
+      row.push({text:ks.map(k=>CK[k].l).join(" "),alignment:"center",bold:true,fontSize:8,color:"#2b2b2b",fillColor:ks.length?CK[ks[0]].c:null});}
+    body.push(row);});
+  return {table:{headerRows:1,widths:[86,...Array(12).fill("*")],body},layout:{hLineColor:()=>"#e3dccb",vLineColor:()=>"#e3dccb",paddingTop:()=>4,paddingBottom:()=>4}};
+}
+function monthBlocks(ids,z){
+  const blocks=[];
+  for(let m=1;m<=12;m++){
+    const by={sem:[],dir:[],tra:[],rac:[]};
+    ids.forEach(id=>{const c=cal(V[id],z);KINDS.forEach(k=>{if(c[k].has(m)) by[k].push(V[id].n);});});
+    const l=[]; const lab={sem:"In semenzaio",dir:"Semina/pianta nell'orto",tra:"Trapianta",rac:"Raccogli"};
+    KINDS.forEach(k=>{if(by[k].length) l.push({text:[{text:lab[k]+": ",bold:true,color:G},by[k].join(", ")]});});
+    l.push({text:LAVORI[m],color:MUTED,italics:true});
+    blocks.push({unbreakable:true,margin:[0,0,0,8],table:{widths:["*"],body:[[{stack:[{text:MESI[m-1],bold:true,fontSize:11.5,color:G,margin:[0,0,0,3]},{ul:l,fontSize:8.6,lineHeight:1.15,markerColor:LEAF}],margin:[4,4,4,4]}]]},
+      layout:{hLineColor:()=>"#e3dccb",vLineColor:()=>"#e3dccb",fillColor:()=>"#fcfaf5"}});
+  }
+  return {columns:[{width:"*",stack:blocks.filter((b,i)=>i%2===0)},{width:"*",stack:blocks.filter((b,i)=>i%2===1)}],columnGap:10};
+}
+function shopping(ids,plans){
+  const tot={}; plans.forEach(x=>{if(x.plan) Object.entries(x.plan.counts).forEach(([id,n])=>tot[id]=(tot[id]||0)+n);});
+  const body=[[{text:"Ortaggio",bold:true,color:"#fff",fillColor:G},{text:"Quante",bold:true,color:"#fff",fillColor:G,alignment:"center"},{text:"Cosa comprare",bold:true,color:"#fff",fillColor:G}]];
+  ids.forEach(id=>{const v=V[id],n=tot[id]||0; let what;
+    if(id==="aglio") what=`${n} spicchi: circa ${Math.max(1,Math.ceil(n/10))} ${Math.ceil(n/10)>1?"teste":"testa"} d'aglio da semina`;
+    else if(id==="patata") what=`${n} patate da semina (circa ${fmtN(Math.max(.5,Math.round(n*.07*2)/2))} kg)`;
+    else if(id==="cipolla") what=`${n} bulbilli (una retina) oppure ${n} piantine`;
+    else if(id==="fragola") what=`${n} piantine dal vivaio`;
+    else if(v.sem||v.tra) what=`${n} piantine dal vivaio, oppure 1 bustina di semi se fai il semenzaio`;
+    else what=n>60?"2 bustine di semi":"1 bustina di semi";
+    body.push([{text:v.n,bold:true},{text:String(n),alignment:"center"},what]);});
+  return {table:{headerRows:1,widths:[110,46,"*"],body},fontSize:9,layout:{hLineColor:()=>"#e3dccb",vLineColor:()=>"#e3dccb",paddingTop:()=>4,paddingBottom:()=>4,fillColor:(r)=>r>0&&r%2===0?"#faf6ee":null}};
+}
+function cards(ids,mode){
+  const card=id=>{const v=V[id]; const names=a=>{const s=a.filter(x=>V[x]); s.sort((p,q)=>(ids.includes(q)?1:0)-(ids.includes(p)?1:0)); return s.slice(0,8).map(x=>V[x].n.toLowerCase());};
+    const st=[{text:v.n,bold:true,fontSize:12,color:v.c},{text:FAM[v.f],fontSize:7.8,color:MUTED,margin:[0,0,0,3]}];
+    if(mode==="balcone"&&v.v){const vv=v.v;st.push({text:[{text:"In vaso: ",bold:true},vv.t==="fioriera"?`fioriera da ${vv.d} cm (${vv.l} L), ${vv.n} piante`:vv.t==="sacco"?`sacco da ${vv.l} L, ${vv.n} tuberi`:`vaso Ø ${vv.d} cm (${vv.l} L), ${vv.n} ${vv.n>1?"piante":"pianta"}`]});}
+    else st.push({text:[{text:"Distanze: ",bold:true},`${v.sp} cm tra le piante, ${v.ri} cm tra le file`]});
+    if(v.ok.length) st.push({text:[{text:"Vicini amici: ",bold:true,color:LEAF},joinIt(names(v.ok))]});
+    if(v.no.length) st.push({text:[{text:"Da tenere lontano da: ",bold:true,color:"#b23a2e"},joinIt(names(v.no))]});
+    st.push({text:v.tip,margin:[0,3,0,0],color:"#333"});
+    return {unbreakable:true,margin:[0,0,0,8],table:{widths:["*"],body:[[{stack:st,fontSize:8.6,lineHeight:1.15,margin:[4,4,4,4]}]]},layout:{hLineColor:()=>"#e3dccb",vLineColor:()=>"#e3dccb"}};};
+  const b=ids.map(card);
+  return {columns:[{width:"*",stack:b.filter((x,i)=>i%2===0)},{width:"*",stack:b.filter((x,i)=>i%2===1)}],columnGap:10};
+}
+function rotation(ids){
+  const fams=[...new Set(ids.map(id=>V[id].f))];
+  const body=[[{text:"Dove quest'anno hai…",bold:true,color:"#fff",fillColor:G},{text:"…l'anno prossimo metti",bold:true,color:"#fff",fillColor:G}]];
+  fams.forEach(f=>body.push([FAM[f],FAM[ROT[f]]]));
+  return {table:{widths:["*","*"],body},fontSize:9,layout:{hLineColor:()=>"#e3dccb",vLineColor:()=>"#e3dccb",paddingTop:()=>4,paddingBottom:()=>4}};
+}
+function pdfDef(C,imgs,wm){
+  const st=C.st, z=C.z;
+  const title=clean(st.nome)||(st.tipo==="balcone"?"Il tuo orto sul balcone":"Il tuo orto");
+  const space=st.tipo==="balcone"?`Balcone ${BALC[st.balc].n.toLowerCase()} (${BALC[st.balc].d})`:`Orto ${fmtM(st.lung)} × ${fmtM(st.larg)} (${fmtN(Math.round(st.lung*st.larg/1000)/10)} m²)`;
+  const chip=(k,v)=>({stack:[{text:k.toUpperCase(),fontSize:7,bold:true,color:MUTED,characterSpacing:.6},{text:v,fontSize:9.6,bold:true,color:"#1f2a1c"}],fillColor:"#f3eee2",margin:[6,5,6,5]});
+  const c=[
+    {columns:[{stack:[{text:"IL PIANO DEL TUO ORTO 2027",fontSize:8.5,bold:true,color:LEAF,characterSpacing:1.3},{text:title,fontSize:23,bold:true,color:G,margin:[0,2,0,0]}]},
+      {width:"auto",stack:[{text:"Orto Pronto",bold:true,fontSize:12,color:G,alignment:"right"},{text:"orto su misura",fontSize:8,color:MUTED,alignment:"right"}]}]},
+    {canvas:[{type:"rect",x:0,y:6,w:523,h:3,color:LEAF}],margin:[0,0,0,8]},
+    {table:{widths:["*","*","auto","*"],body:[[chip("Zona",ZONE[z].n+(C.sample?" (esempio)":"")),chip("Spazio",space),chip("Persone",st.persone>=6?"6 o più":String(st.persone)),chip("Stagione",st.stag==="EI"?"Tutto l'anno":st.stag==="E"?"Primavera–estate":"Autunno–inverno")]]},layout:{hLineColor:()=>"#fff",vLineColor:()=>"#fff",hLineWidth:()=>2,vLineWidth:()=>3},margin:[0,0,0,10]}
+  ];
+  let first=true;
+  C.plans.forEach((x,i)=>{ if(!x.plan) return; c.push(...planBlocks(x.plan,x.k,z,first,imgs[i])); first=false; });
+  if(first) c.push({text:"Scegli almeno un ortaggio per vedere il tuo piano.",margin:[0,30,0,0],fontSize:13,color:MUTED});
+  if(C.all.length){
+    c.push(H2(`Il calendario del tuo orto · ${ZONE[z].n}`,true),
+      {text:"Ogni riga è un ortaggio, ogni colonna un mese. Le lettere dicono cosa fare in quel mese.",fontSize:9,color:MUTED,margin:[0,0,0,8]},
+      calendarTable(C.all,z),
+      {margin:[0,10,0,0],columns:KINDS.map(k=>({width:"auto",columns:[{width:16,table:{widths:[10],body:[[{text:CK[k].l,bold:true,fontSize:8,alignment:"center",fillColor:CK[k].c}]]},layout:"noBorders"},{width:"auto",text:CK[k].t,fontSize:8.4,margin:[2,1,10,0]}]})),columnGap:4},
+      {text:z==="M"?"In montagna aspetta che non geli più (di solito da metà-fine maggio) prima di trapiantare gli ortaggi estivi.":"Sono date medie per la tua zona: se la primavera è fredda, aspetta una settimana in più per i trapianti degli ortaggi estivi.",fontSize:8.6,color:MUTED,italics:true,margin:[0,10,0,0]},
+      {text:"La tua lista della spesa",bold:true,fontSize:12,color:G,margin:[0,16,0,6]},
+      shopping(C.all,C.plans),
+      ...(C.all.some(id=>V[id].sem)?[{unbreakable:true,margin:[0,14,0,0],table:{widths:["*"],body:[[{stack:[
+        {text:"Il semenzaio in 4 passi",bold:true,fontSize:12,color:G,margin:[0,0,0,4]},
+        {ol:["Riempi vasetti o vaschette alveolari con terriccio da semina, leggero e già umido.","Metti 2–3 semi per vasetto, coperti da mezzo centimetro di terra, e scrivi il nome su un'etichetta.","Tieni al caldo (18–22 °C) vicino a una finestra luminosa. Terra sempre umida ma mai fradicia: meglio lo spruzzino.","Quando le piantine hanno 4–6 foglie e non fa più freddo, tienile fuori qualche ora al giorno per una settimana, poi trapiantale."],fontSize:9,lineHeight:1.2},
+        {text:"Non hai tempo per il semenzaio? Compra le piantine già pronte al vivaio nel mese del trapianto (T).",fontSize:8.8,color:MUTED,italics:true,margin:[0,5,0,0]}],margin:[6,6,6,6]}]]},
+        layout:{hLineColor:()=>"#cfe3c4",vLineColor:()=>"#cfe3c4",fillColor:()=>"#f2f8ee"}}]:[]),
+      H2("Cosa fare mese per mese",true),monthBlocks(C.all,z),
+      H2("Le schede dei tuoi ortaggi",true),cards(C.all,st.tipo),
+      {unbreakable:true,stack:[H2("Le regole d'oro dell'orto",false),
+        {ol:["Annaffia la mattina presto o la sera, al piede delle piante e mai sulle foglie.","Copri la terra con paglia o erba secca (pacciamatura): serve meno acqua e crescono meno erbacce.","Trapianta nel pomeriggio e annaffia subito, così le piantine non soffrono il sole.","Insalate, ravanelli e fagiolini: semina poco e spesso, ogni 3–4 settimane, per raccogliere sempre.","Metti qualche fiore ai bordi (tagete, calendula): tengono lontani molti insetti e attirano le api.","Non rimettere la stessa famiglia nello stesso posto l'anno dopo: guarda la tabella qui sotto."],fontSize:9.6,lineHeight:1.25,margin:[0,0,0,12]},
+        {text:"L'anno prossimo: cambia posto (rotazione)",bold:true,fontSize:12,color:G,margin:[0,0,0,6]},
+        {text:"Ogni famiglia di ortaggi consuma la terra in modo diverso. Cambiando posto ogni anno la terra resta fertile e le malattie non si accumulano.",fontSize:9,color:MUTED,margin:[0,0,0,6]},
+        rotation(C.all)],margin:[0,14,0,0]}
+    );
+  }
+  const def={pageSize:"A4",pageMargins:[36,36,36,42],content:c,defaultStyle:{font:"Roboto",fontSize:9.4,color:"#2b3327"},
+    info:{title:"Il piano del tuo orto 2027 – Orto Pronto",creator:"Orto Pronto"},
+    footer:(p,n)=>({columns:[{text:"Orto Pronto · il piano del tuo orto 2027",fontSize:7.5,color:"#9aa092"},{text:`pagina ${p} di ${n}`,alignment:"right",fontSize:7.5,color:"#9aa092"}],margin:[36,14,36,0]})};
+  if(wm){def.watermark=WM;def.background=()=>wmRows();}
+  return def;
+}
+
+/* ================= libraries + preview ================= */
+function loadScript(src){return new Promise((res,rej)=>{const s=document.createElement("script");s.src=src;s.onload=res;s.onerror=rej;document.head.appendChild(s);});}
+let libsP=null;
+function libs(){
+  if(!libsP) libsP=(async()=>{
+    const B="https://cdnjs.cloudflare.com/ajax/libs/";
+    await loadScript(B+"pdfmake/0.2.10/pdfmake.min.js"); await loadScript(B+"pdfmake/0.2.10/vfs_fonts.min.js");
+    await loadScript(B+"pdf.js/3.11.174/pdf.min.js");
+    pdfjsLib.GlobalWorkerOptions.workerSrc=B+"pdf.js/3.11.174/pdf.worker.min.js";
+    try{await Promise.all([document.fonts.load("900 20px Nunito"),document.fonts.load("700 20px Nunito"),document.fonts.load("800 20px Nunito")]);}catch(e){}
+  })().catch(e=>{libsP=null;throw e;});
+  return libsP;
+}
+const pdfBuffer=def=>new Promise((res,rej)=>{try{pdfMake.createPdf(def).getBuffer(res);}catch(e){rej(e);}});
+function buildDef(wm){const C=ctx();const imgs=C.plans.map(x=>x.plan?(x.plan.mode==="terra"?drawTerra(x.plan):drawBalc(x.plan)).toDataURL("image/png"):null);return pdfDef(C,imgs,wm);}
+let rtok=0,lastPages=[];
+async function renderPreview(){
+  const tok=++rtok;
+  $$(".pages .loading").forEach(l=>l.classList.add("on"));
+  try{
+    await libs();
+    const buf=await pdfBuffer(buildDef(!unlocked())); if(tok!==rtok) return;
+    const doc=await pdfjsLib.getDocument({data:buf}).promise; const pages=[];
+    for(let i=1;i<=doc.numPages;i++){
+      const pg=await doc.getPage(i), vp=pg.getViewport({scale:1.8});
+      const cv=document.createElement("canvas"); cv.width=Math.round(vp.width); cv.height=Math.round(vp.height);
+      await pg.render({canvasContext:cv.getContext("2d"),viewport:vp}).promise; pages.push(cv); if(tok!==rtok) return;
+    }
+    lastPages=pages; paint();
+    $("#pnote").textContent=unlocked()?`Il tuo piano: ${pages.length} pagine. Scaricalo dal passaggio «Piano».`:`Anteprima gratuita di ${pages.length} pagine · nel PDF scaricato la scritta «ANTEPRIMA» non c'è`;
+  }catch(e){console.error(e);$$(".pages .loading").forEach(l=>{l.innerHTML="Anteprima non disponibile: controlla la connessione e ricarica la pagina.";});return;}
+  $$(".pages .loading").forEach(l=>l.classList.remove("on"));
+}
+function paint(){
+  ["#pagesD","#pagesM","#pagesP"].forEach(id=>{const box=$(id);if(!box)return;box.querySelectorAll("canvas").forEach(c=>c.remove());
+    lastPages.forEach(src=>{const c=document.createElement("canvas");c.width=src.width;c.height=src.height;c.getContext("2d").drawImage(src,0,0);box.appendChild(c);});});
+}
+const schedule=debounce(renderPreview,400);
+function changed(){S.touched=true;save();renderSummary();schedule();}
+
+/* ================= builder UI ================= */
+function setSeg(id,val){$$(`#${id} button`).forEach(b=>b.classList.toggle("on",b.dataset.v===String(val)));}
+function renderZona(){
+  $("#zona").innerHTML=Object.entries(ZONE).map(([k,z])=>`<button type="button" class="optc${S.zona===k?" on":""}" data-v="${k}"><span class="oi">${emojiOK(ZICON[k])?ZICON[k]:""}</span><span><b>${z.n}</b><small>${z.es}</small></span></button>`).join("");
+}
+function renderSpace(){
+  setSeg("tipo",S.tipo); setSeg("persone",Math.min(6,S.persone));
+  $("#terraBox").style.display=S.tipo==="terra"?"":"none"; $("#balcBox").style.display=S.tipo==="balcone"?"":"none";
+  $$(".stepper").forEach(st=>{st.querySelector("output").innerHTML=`${fmtN(S[st.dataset.k]/100)} <small>m</small>`;});
+  $("#area").textContent=`Superficie: ${fmtN(Math.round(S.lung*S.larg/1000)/10)} m²`;
+  $("#balc").innerHTML=Object.entries(BALC).map(([k,b])=>`<button type="button" class="optc${S.balc===k?" on":""}" data-v="${k}"><span><b>${b.n}</b><small>${b.d}</small></span></button>`).join("");
+}
+function renderVeg(){
+  const box=$("#vegBox"); const seasons=S.stag==="EI"?["E","I"]:[S.stag]; setSeg("stag",S.stag);
+  box.innerHTML=seasons.map(k=>{const sel=k==="E"?S.selE:S.selI;
+    const cats=CAT.map(([cn,ids])=>{const list=ids.filter(id=>V[id].s.includes(k)); if(!list.length) return "";
+      return `<div class="catlbl">${cn}</div><div class="chips">${list.map(id=>{const v=V[id],dis=S.tipo==="balcone"&&!v.v;
+        return `<button type="button" class="chip${sel.includes(id)&&!dis?" on":""}" data-s="${k}" data-id="${id}"${dis?' disabled title="Troppo grande per il vaso"':""}>${em(v)}${esc(v.n)}</button>`;}).join("")}</div>`;}).join("");
+    return `<div class="season"><h4>${k==="E"?"☀️ ":"❄️ "}${STAG[k]}</h4><p class="small">${k==="E"?"Si semina da gennaio a giugno, si raccoglie in estate.":"Si semina in estate, si raccoglie da ottobre a primavera."}${S.tipo==="balcone"?" Gli ortaggi barrati sono troppo grandi per il vaso.":""}</p>
+      <div class="quick"><button type="button" data-q="classici" data-s="${k}">⭐ Metti i classici</button><button type="button" data-q="none" data-s="${k}">Togli tutto</button><span class="small" style="align-self:center">${sel.length} scelti</span></div>${cats}</div>`;}).join("");
+}
+function renderSummary(){
+  const box=$("#summary"); if(!box) return; const C=ctx();
+  box.innerHTML=C.plans.map(x=>{ if(!x.plan) return `<div class="warn">${STAG[x.k]}: non hai scelto nessun ortaggio. <a href="#" data-goto="3">Sceglili qui</a></div>`;
+    const P=x.plan, nn=notes(P,C.z).slice(0,2);
+    const what=P.mode==="terra"?`${P.rows.length} file`:`${P.pots.length} vasi`;
+    return `<div class="summary"><h4>${STAG[x.k]} · ${what}</h4><ul>${P.order.map(id=>`<li>${em(V[id])}${esc(qty(id,P.counts[id]))}</li>`).join("")}</ul></div>${nn.map(n=>`<div class="warn">${esc(n)}</div>`).join("")}`;}).join("");
+}
+function renderProg(){
+  const p=$("#prog"); p.innerHTML="";
+  STEPS.forEach((s,i)=>{const b=document.createElement("button");b.type="button";const n=i+1;b.className=n===S.step?"on":(n<S.step?"done":"");b.innerHTML=`<b>${n}</b>${s}`;b.onclick=()=>go(n);p.appendChild(b);});
+}
+function flash(el){el.animate([{outline:"3px solid #c63b2e",outlineOffset:"4px"},{outline:"3px solid transparent",outlineOffset:"4px"}],{duration:1200});}
+function go(n,scroll=true){
+  if(n>1&&!S.zona){S.step=1;$$(".pane").forEach(p=>p.classList.toggle("on",+p.dataset.step===1));renderProg();$("#zona").scrollIntoView({block:"center",behavior:"smooth"});flash($("#zona"));return;}
+  if(n>3){const C=ctx(); if(!C.all.length){go(3);flash($("#vegBox"));return;}}
+  S.step=Math.max(1,Math.min(4,n)); save();
+  $$(".pane").forEach(p=>p.classList.toggle("on",+p.dataset.step===S.step));
+  $("#prevBtn").style.visibility=S.step===1?"hidden":"visible";
+  $("#nextBtn").style.display=S.step===4?"none":"";
+  renderProg();
+  if(S.step===3) count("passo3");
+  if(S.step===4){renderSummary();paint();count("passo4");}
+  updMbar();
+  if(scroll){const y=$("#prog").getBoundingClientRect().top+scrollY-80; if(Math.abs(scrollY-y)>40) scrollTo({top:y,behavior:"smooth"});}
+}
+function pulseNext(){[$("#nextBtn"),$("#mbarNext")].forEach(b=>{if(!b)return;b.classList.remove("pulse");void b.offsetWidth;b.classList.add("pulse");});}
+let inBuilder=false;
+function updMbar(){
+  $("#mbarCta").style.display=inBuilder?"none":"";
+  $("#mbarPrev").style.display=inBuilder?"":"none";
+  const n=$("#mbarNext"); n.style.display=inBuilder?"":"none"; n.textContent=S.step===4?"⬇️ Scarica il piano":"Avanti →";
+}
+
+/* ================= unlock / pay ================= */
+const unlocked=()=>document.body.classList.contains("unlocked");
+const normCode=c=>c.toUpperCase().replace(/[^A-Z0-9]/g,"");
+async function codeHash(code){const enc=new TextEncoder();const key=await crypto.subtle.importKey("raw",enc.encode(normCode(code)),"PBKDF2",false,["deriveBits"]);const bits=await crypto.subtle.deriveBits({name:"PBKDF2",salt:enc.encode(SALT),iterations:ITER,hash:"SHA-256"},key,256);return [...new Uint8Array(bits)].slice(0,16).map(b=>b.toString(16).padStart(2,"0")).join("");}
+async function tryCode(code,silent){
+  if(normCode(code).length<8){if(!silent)showMsg("Controlla il codice: è nel formato OR-XXXX-XXXX","err");return false;}
+  if(HASHES.has(await codeHash(code))){
+    document.body.classList.add("unlocked"); localStorage.setItem("op_code",normCode(code));
+    if(!silent){count("codice-attivato");showMsg("Codice attivato! Ora puoi scaricare il piano 🎉","ok");setTimeout(()=>{closeAll();if(S.zona)go(4,false);$("#crea").scrollIntoView();},900);}
+    schedule(); return true;
+  }
+  if(!silent) showMsg("Codice non valido. Controlla di averlo copiato bene.","err"); return false;
+}
+function showMsg(t,c){const m=$("#codeMsg");m.textContent=t;m.className="msg "+c;}
+function orderId(){let id=localStorage.getItem("op_order");if(!id){id="OR"+Math.floor(1000+Math.random()*9000);localStorage.setItem("op_order",id);}return id;}
+const waLink=t=>`https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(t)}`;
+let payWay="paypal";
+function updatePay(){
+  const oid=orderId();
+  const msg=payWay==="paypal"?`Ciao! 🌱 Vorrei sbloccare il piano del mio orto (${CONFIG.prezzo}€). Ordine ${oid}. Pago con PayPal.`
+                             :`Ciao! 🌱 Vorrei sbloccare il piano del mio orto (${CONFIG.prezzo}€). Ordine ${oid}. Mi mandi i dati per il bonifico?`;
+  $("#btnWa").href=waLink(msg); $("#btnPP").href=CONFIG.paypal;
+  $("#btnWaPaid").href=waLink(`Ciao! Ho pagato ${CONFIG.prezzo}€ con PayPal per il piano dell'orto (ordine ${oid}). Ti mando la conferma del pagamento 🌱`);
+  $("#ppBox").style.display=payWay==="paypal"?"block":"none"; setSeg("payWay",payWay);
+}
+function openPay(){count("pagamento");closeAll();updatePay();$("#codeMsg").textContent="";$("#payModal").classList.add("open");}
+function closeAll(){$$(".modal.open").forEach(m=>m.classList.remove("open"));}
+
+function inApp(){return /FBAN|FBAV|FB_IAB|FBIOS|Instagram/i.test(navigator.userAgent);}
+function device(){const u=navigator.userAgent;const os=/iPhone|iPad|iPod/.test(u)?"iPhone/iPad":/Android/.test(u)?"Android":/Mac/.test(u)?"Mac":/Windows/.test(u)?"Windows":"altro";
+  const br=inApp()?"browser di Facebook/Instagram":/Edg\//.test(u)?"Edge":/SamsungBrowser/.test(u)?"Samsung Internet":/CriOS|Chrome\//.test(u)?"Chrome":/Firefox|FxiOS/.test(u)?"Firefox":/Safari/.test(u)?"Safari":"altro";return os+", "+br;}
+function updateReport(){
+  const msg=["Ciao! 🌱 Ho bisogno di aiuto con Orto Pronto.","Problema: "+$("#repType").value,clean($("#repText").value)?"Dettagli: "+$("#repText").value.trim():"","Ordine: "+orderId()+" · Codice attivo: "+(unlocked()?"sì":"no"),"Dispositivo: "+device()].filter(Boolean).join("\n");
+  $("#btnReport").href=waLink(msg);
+}
+function openHelp(section,type){closeAll();if(type)$("#repType").value=type;updateReport();$("#helpModal").classList.add("open");const b=$("#helpModal .box");if(section==="report")setTimeout(()=>b.scrollTop=b.scrollHeight,30);else b.scrollTop=0;}
+
+async function download(){
+  if(!unlocked()){openPay();return;}
+  const b=$("#dlBtn"), old=b.textContent; b.disabled=true; b.textContent="Preparo il PDF…";
+  try{
+    count("download"); await libs();
+    const nm=clean(S.nome).replace(/[^\wÀ-ÿ]+/g,"_").replace(/^_|_$/g,"");
+    pdfMake.createPdf(buildDef(false)).download(`Piano_orto_2027${nm?"_"+nm:""}.pdf`);
+    b.textContent="✓ Scaricato! Controlla i download"; setTimeout(()=>{b.textContent=old;b.disabled=false;},3500);
+  }catch(e){console.error(e);b.textContent=old;b.disabled=false;openHelp("report","Il PDF non si scarica");}
+}
+
+/* ================= init ================= */
+(function init(){
+  renderZona(); renderSpace(); renderVeg();
+  const nm=$("#nome"); nm.value=S.nome; nm.addEventListener("input",()=>{S.nome=nm.value;changed();});
+  $("#zona").addEventListener("click",e=>{const b=e.target.closest("[data-v]");if(!b)return;S.zona=b.dataset.v;renderZona();changed();count("iniziato");setTimeout(()=>go(2),250);});
+  $$("#tipo button").forEach(b=>b.onclick=()=>{S.tipo=b.dataset.v;if(S.tipo==="balcone")count("balcone");renderSpace();renderVeg();changed();});
+  $$("#persone button").forEach(b=>b.onclick=()=>{S.persone=+b.dataset.v;renderSpace();changed();});
+  $("#balc").addEventListener("click",e=>{const b=e.target.closest("[data-v]");if(!b)return;S.balc=b.dataset.v;renderSpace();changed();pulseNext();});
+  $$(".stepper").forEach(st=>st.addEventListener("click",e=>{const b=e.target.closest("[data-d]");if(!b)return;const k=st.dataset.k;
+    S[k]=Math.max(50,Math.min(5000,S[k]+(+b.dataset.d)*100));
+    if(S.lung<S.larg&&k==="larg") S.lung=S.larg; if(S.lung<S.larg&&k==="lung") S.larg=S.lung;
+    renderSpace();changed();}));
+  $$("#stag button").forEach(b=>b.onclick=()=>{S.stag=b.dataset.v;renderVeg();changed();});
+  $("#vegBox").addEventListener("click",e=>{
+    const q=e.target.closest("[data-q]"); if(q){const k=q.dataset.s;const arr=q.dataset.q==="classici"?CLASSICI[k].slice():[];if(k==="E")S.selE=arr;else S.selI=arr;renderVeg();changed();return;}
+    const c=e.target.closest(".chip[data-id]"); if(!c||c.disabled) return; const k=c.dataset.s, id=c.dataset.id, arr=k==="E"?S.selE:S.selI;
+    const i=arr.indexOf(id); if(i>=0) arr.splice(i,1); else arr.push(id); renderVeg(); changed();
+  });
+  $("#prevBtn").onclick=()=>go(S.step-1); $("#nextBtn").onclick=()=>go(S.step+1);
+  $("#dlBtn").onclick=download;
+  $$("#payWay button").forEach(b=>b.onclick=()=>{payWay=b.dataset.v;updatePay();});
+  $("#btnCode").onclick=async()=>{const b=$("#btnCode");b.disabled=true;await tryCode($("#codeIn").value);b.disabled=false;};
+  $("#codeIn").addEventListener("keydown",e=>{if(e.key==="Enter")$("#btnCode").click();});
+  $("#repType").addEventListener("change",updateReport); $("#repText").addEventListener("input",updateReport);
+  $("#mbarNext").onclick=()=>{if(S.step===4) download(); else go(S.step+1);};
+  $("#btnWa").addEventListener("click",()=>count("click-whatsapp"));
+  $("#btnPP").addEventListener("click",()=>count("click-paypal"));
+  $("#btnReport").addEventListener("click",()=>count("segnalazione"));
+  $("#mbarPrev").onclick=()=>{count("anteprima");closeAll();$("#prevModal").classList.add("open");paint();};
+  document.addEventListener("click",e=>{
+    const h=e.target.closest("[data-open-help]"); if(h){e.preventDefault();openHelp(h.dataset.openHelp,h.dataset.type);return;}
+    if(e.target.closest("[data-open-pay]")){e.preventDefault();openPay();return;}
+    const gt=e.target.closest("[data-goto]"); if(gt){e.preventDefault();closeAll();go(+gt.dataset.goto);return;}
+    if(e.target.closest("[data-close]")||e.target.classList.contains("modal")) closeAll();
+  });
+  document.addEventListener("keydown",e=>{if(e.key==="Escape")closeAll();});
+  countVisit();
+  if(isFinite(+CONFIG.whatsapp)) $("#footContact").innerHTML=`WhatsApp: <a href="https://wa.me/${CONFIG.whatsapp}">scrivici</a>`;
+  if(inApp()) $("#iab").style.display="block";
+  go(S.step||1,false); renderSummary();
+  const io=new IntersectionObserver(es=>es.forEach(en=>{inBuilder=en.isIntersecting;updMbar();}),{threshold:.05});
+  io.observe($("#crea"));
+  const saved=localStorage.getItem("op_code"); if(saved) tryCode(saved,true);
+  const start=()=>renderPreview();
+  if(document.readyState==="complete") setTimeout(start,300); else addEventListener("load",()=>setTimeout(start,300));
+})();
+
+</script>
+</body>
+</html>
